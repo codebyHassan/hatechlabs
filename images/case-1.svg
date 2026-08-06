@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <rect width="600" height="400" fill="#D2E3FC"/>
+  
+  <!-- Technical drawing grid overlay -->
+  <line x1="50" y1="0" x2="50" y2="400" stroke="rgba(26,26,26,0.03)" />
+  <line x1="150" y1="0" x2="150" y2="400" stroke="rgba(26,26,26,0.03)" />
+  <line x1="250" y1="0" x2="250" y2="400" stroke="rgba(26,26,26,0.03)" />
+  <line x1="350" y1="0" x2="350" y2="400" stroke="rgba(26,26,26,0.03)" />
+  <line x1="450" y1="0" x2="450" y2="400" stroke="rgba(26,26,26,0.03)" />
+  
+  <!-- Collaborative board mockup layout -->
+  <rect x="80" y="80" width="440" height="240" rx="12" fill="white" stroke="rgba(26,26,26,0.08)" stroke-width="1.5" />
+  
+  <!-- Board widgets -->
+  <rect x="120" y="120" width="80" height="60" rx="6" fill="#EFF6FF" stroke="rgba(26,26,26,0.05)" />
+  <rect x="260" y="120" width="80" height="60" rx="6" fill="#C6F6D5" stroke="rgba(26,26,26,0.05)" />
+  <rect x="400" y="120" width="80" height="60" rx="6" fill="#E0E7FF" stroke="rgba(26,26,26,0.05)" />
+  
+  <!-- Connecting lines -->
+  <path d="M 200 150 Q 230 130 260 150 M 340 150 Q 370 170 400 150" stroke="#1A1A1A" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+  
+  <!-- User cursors pointer line art -->
+  <path d="M 230 145 L 245 155 L 238 158 Z" fill="#1A1A1A" />
+  <text x="248" y="168" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1A1A1A">User A</text>
+  
+  <path d="M 370 165 L 385 175 L 378 178 Z" fill="#1A1A1A" />
+  <text x="388" y="188" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1A1A1A">User B</text>
+
+  <!-- Labels -->
+  <text x="90" y="300" font-family="monospace" font-size="10" fill="rgba(26,26,26,0.4)">PROJECT: SMART_MEETINGS // MIRO</text>
+</svg>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/jpeg" href="images/favicon.jpeg">
+  <title>404 | Lost in the Code | Hatechlabs</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://hatechlabs.me/404.html">
+
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .error-container {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 180px 20px 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .error-code {
+      font-size: clamp(100px, 16vw, 220px);
+      font-weight: 800;
+      letter-spacing: -8px;
+      line-height: 0.8;
+      background: linear-gradient(135deg, var(--accent-lavender), #0D5C34);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 25px;
+      position: relative;
+      animation: pulse 4s infinite ease-in-out;
+    }
+
+    .error-message {
+      font-size: clamp(20px, 3.5vw, 36px);
+      font-weight: 800;
+      letter-spacing: -1px;
+      margin-bottom: 15px;
+      text-transform: uppercase;
+    }
+
+    .error-desc {
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 500px;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+
+    /* Grid background */
+    .bg-grid-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image:
+        linear-gradient(rgba(26, 26, 26, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(26, 26, 26, 0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      background-position: center center;
+      z-index: -1;
+      mask-image: radial-gradient(circle, black, transparent 80%);
+      -webkit-mask-image: radial-gradient(circle, black, transparent 80%);
+    }
+
+    .floating-code-snippet {
+      position: absolute;
+      font-family: monospace;
+      font-size: 12px;
+      color: rgba(37, 99, 235, 0.15);
+      pointer-events: none;
+      z-index: -1;
+      text-align: left;
+    }
+
+    .floating-1 {
+      top: 25%;
+      left: 10%;
+      transform: rotate(-5deg);
+    }
+
+    .floating-2 {
+      top: 40%;
+      right: 12%;
+      transform: rotate(8deg);
+    }
+
+    .floating-3 {
+      bottom: 20%;
+      left: 15%;
+      transform: rotate(12deg);
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.03);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <script>
+    if (sessionStorage.getItem('hatechlabs_loaded')) {
+      document.documentElement.classList.add('already-loaded');
+    }
+  </script>
+
+  <!-- Full Screen Initial Site Loader -->
+  <div id="site-loader" class="site-loader-overlay">
+    <div class="loader-door loader-door-left"></div>
+    <div class="loader-door loader-door-right"></div>
+  </div>
+
+  <!-- Custom Cursor Elements -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Sticky Header Navigation -->
+  <header class="site-header">
+    <a href="index.html" class="logo" aria-label="Hatech Labs Home">
+      <img src="images/blackandwhitelogo.png" alt="Hatech Labs Logo" class="navbar-favicon">
+    </a>
+    <nav class="header-nav">
+      <a href="index.html" class="link-btn">Home</a>
+      <a href="services.html" class="link-btn">Services</a>
+      <a href="cases.html" class="link-btn">Cases</a>
+      <a href="about.html" class="link-btn">About</a>
+      <a href="contact.html" class="link-btn">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="solid-btn">Let's connect</a>
+    </div>
+  </header>
+
+  <!-- Bottom Floating Navigation Bar -->
+  <div class="bottom-nav-container">
+    <nav class="bottom-nav">
+      <a href="index.html" class="bottom-nav-item">
+        <span class="active-dot"></span>
+        <span>Home</span>
+      </a>
+      <a href="services.html" class="bottom-nav-item">
+        <span class="active-dot"></span>
+        <span>Services</span>
+      </a>
+      <a href="cases.html" class="bottom-nav-item">
+        <span class="active-dot"></span>
+        <span>Cases</span>
+      </a>
+      <a href="about.html" class="bottom-nav-item">
+        <span class="active-dot"></span>
+        <span>About</span>
+      </a>
+      <a href="contact.html" class="bottom-nav-item">
+        <span class="active-dot"></span>
+        <span>Contact</span>
+      </a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Cinematic 404 Container -->
+    <section class="error-container">
+      <div class="bg-grid-overlay"></div>
+
+      <!-- Floating programming lines for flavor -->
+      <div class="floating-code-snippet floating-1">
+        <span style="color: #0D5C34;">const</span> router = new Router();<br>
+        router.resolve(window.location);<br>
+        <span style="color: #991B1B;">// throw new RouteNotFoundError();</span>
+      </div>
+      <div class="floating-code-snippet floating-2">
+        GET /requested-resource HTTP/1.1<br>
+        Host: hatechlabs.me<br>
+        Connection: keep-alive<br>
+        <span style="color: #991B1B;">HTTP/1.1 404 Not Found</span>
+      </div>
+      <div class="floating-code-snippet floating-3">
+        &lt;div class="lost-in-code"&gt;<br>
+        &nbsp;&nbsp;&lt;p&gt;Pointer points to NULL&lt;/p&gt;<br>
+        &lt;/div&gt;
+      </div>
+
+      <h1 class="error-code">404</h1>
+      <h2 class="error-message">Lost in the Code</h2>
+      <p class="error-desc">The requested resource could not be found, or it was purged from our system during
+        compilation.</p>
+
+      <a href="index.html" class="solid-btn" style="padding: 16px 36px;">Re-Initialize Home</a>
+    </section>
+
+    <!-- Footer Scene (same as landing pages) -->
+    <section class="footer-wrap">
+      <div class="container">
+        <!-- Footer contact CTA -->
+        <div class="footer-top-grid">
+          <div class="footer-left">
+            <h2 class="section-title reveal-text">Let's build<br>something epic</h2>
+
+            <div class="curve-svg-container">
+              <svg class="curve-svg" viewBox="0 0 500 120" preserveAspectRatio="none">
+                <path id="footer-arrow-path" d="M10 80 C 150 10, 350 110, 480 30" />
+                <path d="M465 20 L480 30 L460 45" stroke="var(--accent-lavender)" stroke-width="3" fill="none" />
+              </svg>
+            </div>
+
+            <div class="footer-contact-info">
+              <p>We establish flexible pods of developers, DevOps, and testing engineers that integrate into your
+                operations. Speak to our lead architect today.</p>
+              <div class="footer-contact-details">
+                <div class="contact-detail-item">
+                  <a href="mailto:hatechlabs.me@gmail.com" class="link-btn">hatechlabs.me@gmail.com</a>
+                </div>
+                <div class="contact-detail-item">
+                  <span class="link-btn">Johar Town, Lahore, Pakistan</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-right">
+            <div class="footer-nav-col">
+              <h4>Quick Links</h4>
+              <ul class="footer-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="cases.html">Cases</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Hub</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer bottom links -->
+      <footer class="footer-bottom container">
+        <div class="footer-bottom-col">
+          <a href="index.html" class="logo footer-logo">
+            <img src="images/hatechlabs-logo.png" alt="Hatech Labs Logo">
+            <span class="typing-text" data-text="hatechlabs">hatechlabs</span><span class="typing-cursor"></span>
+          </a>
+          <p class="footer-tagline">From code to strategy, we've got you.</p>
+          <p class="copyright-text" style="margin-top: 15px;">&copy; 2026 Hatech Labs. All rights reserved.</p>
+        </div>
+        <div class="footer-bottom-col">
+          <h4>Capabilities</h4>
+          <ul class="footer-bottom-links">
+            <li><a href="services.html#engineering">Django &amp; .NET Apps</a></li>
+            <li><a href="services.html#cloud">Custom ERP &amp; CRM</a></li>
+            <li><a href="services.html#engineering">Custom Solutions</a></li>
+            <li><a href="services.html#cloud">Cloud Infrastructure</a></li>
+          </ul>
+        </div>
+        <div class="footer-bottom-col">
+          <h4>Socials</h4>
+          <ul class="footer-bottom-links">
+            <li><a href="https://www.linkedin.com/company/hatechlabs" target="_blank">LinkedIn</a></li>
+            <li><a href="https://www.facebook.com/hatechlabs" target="_blank">Facebook</a></li>
+            <li><a href="https://x.com/hatechlabs" target="_blank">X / Twitter</a></li>
+            <li><a href="https://www.instagram.com/hatechlabs.me/" target="_blank">Instagram</a></li>
+          </ul>
+        </div>
+      </footer>
+
+      <!-- Copyright & Top button -->
+      <div class="footer-end container">
+        <div class="footer-legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-and-conditions.html">Terms & Conditions</a>
+        </div>
+        <button class="scroll-top-btn" id="scroll-top-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 19V5M5 12L12 5L19 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- GSAP & Lenis Setup -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+
+</html>

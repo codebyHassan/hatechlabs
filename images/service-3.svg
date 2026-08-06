@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <rect width="400" height="400" fill="#121212"/>
+  <rect width="400" height="400" fill="url(#grid)" />
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+  <!-- AI Neural Network -->
+  <g stroke="#0D5C34" stroke-width="1.5">
+    <line x1="200" y1="120" x2="140" y2="180" />
+    <line x1="200" y1="120" x2="260" y2="180" />
+    <line x1="140" y1="180" x2="160" y2="270" />
+    <line x1="260" y1="180" x2="240" y2="270" />
+    <line x1="160" y1="270" x2="200" y2="120" />
+    <line x1="240" y1="270" x2="200" y2="120" />
+    <line x1="140" y1="180" x2="260" y2="180" />
+  </g>
+  
+  <circle cx="200" cy="120" r="10" fill="#0D5C34" stroke="#121212" stroke-width="2"/>
+  <circle cx="140" cy="180" r="8" fill="#0D5C34" stroke="#121212" stroke-width="2"/>
+  <circle cx="260" cy="180" r="8" fill="#0D5C34" stroke="#121212" stroke-width="2"/>
+  <circle cx="160" cy="270" r="8" fill="#0D5C34" stroke="#121212" stroke-width="2"/>
+  <circle cx="240" cy="270" r="8" fill="#0D5C34" stroke="#121212" stroke-width="2"/>
+  
+  <!-- Orbiting dots -->
+  <circle cx="200" cy="200" r="110" stroke="rgba(255,255,255,0.05)" stroke-width="1" fill="none" />
+  <circle cx="90" cy="200" r="4" fill="#2563EB" />
+  <circle cx="310" cy="200" r="4" fill="#2563EB" />
+  
+  <text x="30" y="360" fill="rgba(255,255,255,0.3)" font-family="monospace" font-size="12">MODULE: AI_AUTOMATION</text>
+  <text x="30" y="380" fill="rgba(255,255,255,0.3)" font-family="monospace" font-size="12">ENGINE: LLM // LANGCHAIN // VECTOR_DB</text>
+</svg>

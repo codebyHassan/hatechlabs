@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/jpeg" href="images/favicon.jpeg">
+
+  <!-- SEO Meta Tags -->
+  <title>About Us | From code to strategy, we've got you | Hatechlabs</title>
+  <meta name="description"
+    content="From code to strategy, we've got you. Learn about Hatechlabs Pakistan: Our mission, engineering manifesto, and dedicated tech pods scaling enterprise software globally.">
+  <meta name="keywords"
+    content="Software House Lahore, Tech Agency Pakistan, Web Development Lahore, AI Solutions Pakistan, Enterprise Software Lahore, Hatechlabs, From code to strategy we've got you">
+  <meta name="author" content="Hatechlabs">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hatechlabs.me/about.html">
+
+  <!-- Social Media Meta Tags (Open Graph) -->
+  <meta property="og:title" content="About Us | From code to strategy, we've got you | Hatechlabs">
+  <meta property="og:description"
+    content="From code to strategy, we've got you. Discover our engineering values of low-latency code, modular system architectures, and dedicated tech pods.">
+  <meta property="og:image" content="https://hatechlabs.me/images/team-1.svg">
+  <meta property="og:url" content="https://hatechlabs.me/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hatechlabs">
+
+  <!-- Twitter Card Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Us | From code to strategy, we've got you | Hatechlabs">
+  <meta name="twitter:description"
+    content="From code to strategy, we've got you. Bridging elite software developer pods with global enterprise requirements.">
+  <meta name="twitter:image" content="https://hatechlabs.me/images/team-1.svg">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Hatechlabs",
+    "url": "https://hatechlabs.me/about.html",
+    "description": "From code to strategy, we've got you. Learn about Hatechlabs Pakistan and our systems engineering manifesto.",
+    "publisher": {
+      "@type": "SoftwareHouse",
+      "name": "Hatechlabs",
+      "logo": "https://hatechlabs.me/images/blackandwhitelogo.png"
+    }
+  }
+  </script>
+  <style>
+    .about-hero {
+      padding-top: 180px;
+      min-height: 50vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .stats-section {
+      background-color: var(--accent-sage);
+      padding: 80px 0;
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: clamp(48px, 6vw, 80px);
+      font-weight: 800;
+      letter-spacing: -2px;
+      margin-bottom: 10px;
+    }
+
+    .stat-label {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-secondary);
+    }
+
+    .manifesto-section {
+      padding: 100px 0;
+    }
+
+    .manifesto-title {
+      font-size: clamp(24px, 3.5vw, 44px);
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      margin-bottom: 40px;
+    }
+
+    .manifesto-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+    }
+
+    @media (max-width: 768px) {
+
+      .stats-grid,
+      .manifesto-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <script>
+    if (sessionStorage.getItem('hatechlabs_loaded')) {
+      document.documentElement.classList.add('already-loaded');
+    }
+  </script>
+
+  <!-- Full Screen Initial Site Loader -->
+  <div id="site-loader" class="site-loader-overlay">
+    <div class="loader-door loader-door-left"></div>
+    <div class="loader-door loader-door-right"></div>
+  </div>
+
+  <!-- Custom Cursor Elements -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Sticky Header Navigation -->
+  <header class="site-header">
+    <a href="index.html" class="logo" aria-label="Hatech Labs Home">
+      <img src="images/blackandwhitelogo.png" alt="Hatech Labs Logo" class="navbar-favicon">
+    </a>
+    <nav class="header-nav">
+      <a href="index.html" class="link-btn">Home</a>
+      <a href="services.html" class="link-btn">Services</a>
+      <a href="cases.html" class="link-btn">Cases</a>
+      <a href="about.html" class="link-btn">About</a>
+      <a href="contact.html" class="link-btn">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="solid-btn">Let's connect</a>
+    </div>
+  </header>
+
+  <!-- Bottom Floating Navigation Bar -->
+  <div class="bottom-nav-container">
+    <nav class="bottom-nav">
+      <a href="index.html" class="bottom-nav-item">
+        <span class="active-dot"></span>
+        <span>Home</span>
+      </a>
+      <a href="services.html" class="bottom-nav-item">
+        <span class="active-dot"></span>
+        <span>Services</span>
+      </a>
+      <a href="cases.html" class="bottom-nav-item">
+        <span class="active-dot"></span>
+        <span>Cases</span>
+      </a>
+      <a href="about.html" class="bottom-nav-item active">
+        <span class="active-dot"></span>
+        <span>About</span>
+      </a>
+      <a href="contact.html" class="bottom-nav-item">
+        <span class="active-dot"></span>
+        <span>Contact</span>
+      </a>
+    </nav>
+  </div>
+
+  <main>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+      <div class="container">
+        <h1 class="hero-title" style="margin-bottom: 20px;">We write code<br>that scales</h1>
+        <p class="hero-desc" style="max-width: 600px;">
+          HATECH LABS WAS FOUNDED ON THE BELIEF THAT PREMIUM ENGINEERING AND INTUITIVE INTERFACES SHOULD CO-EXIST,
+          BRIDGING PAKISTANI TALENT WITH GLOBAL SYSTEMS.
+        </p>
+      </div>
+    </section>
+
+    <!-- Stats Panel -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number">40M+</div>
+            <div class="stat-label">End User Reach</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">99.9%</div>
+            <div class="stat-label">System Uptime</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">12+</div>
+            <div class="stat-label">Global Innovators</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manifesto / Core Vision -->
+    <section class="manifesto-section">
+      <div class="container">
+        <h2 class="manifesto-title">Our Engineering Manifesto</h2>
+        <div class="manifesto-grid">
+          <div>
+            <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 15px; letter-spacing: -0.5px;">1. Performance
+              Above All</h3>
+            <p class="about-desc" style="font-size: 15px; line-height: 1.6;">
+              We believe a millisecond saved is a customer earned. We build systems that minimize payload latency,
+              optimize cloud database schemas, and deliver fluid UI paint routines.
+            </p>
+          </div>
+          <div>
+            <h3 style="font-size: 20px; font-weight: 700; margin-bottom: 15px; letter-spacing: -0.5px;">2. Modular
+              Architectures</h3>
+            <p class="about-desc" style="font-size: 15px; line-height: 1.6;">
+              Monoliths create dependencies that paralyze organizations. We structure software as decoupled, independent
+              service structures communicating via clean API gateways.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Leadership section (reused from index) -->
+    <section class="team" style="padding-top: 0;">
+      <div class="container">
+        <h2
+          style="font-size: clamp(32px, 4vw, 60px); font-weight: 800; letter-spacing: -2px; line-height: 1.1; margin-bottom: 40px;">
+          Our Leadership</h2>
+        <div class="team-grid">
+          <!-- Leader 1: Muhammad Ahmad -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <div class="team-avatar-container">
+                <img src="images/team-1.svg" alt="Muhammad Ahmad profile">
+              </div>
+            </div>
+            <div class="team-info">
+              <div class="team-role">Founder & CEO</div>
+              <h3 class="team-name">Muhammad Ahmad</h3>
+              <p class="team-bio">Tech strategist and vision director. Over 10 years of experience leading complex
+                distributed product teams and aligning design systems with modular architecture.</p>
+            </div>
+          </div>
+
+          <!-- Leader 2: Hassan Afzal -->
+          <div class="team-card">
+            <div class="team-card-top">
+              <div class="team-avatar-container">
+                <img src="images/team-2.svg" alt="Hassan Afzal profile">
+              </div>
+            </div>
+            <div class="team-info">
+              <div class="team-role">Co-Founder & VP of Engineering</div>
+              <h3 class="team-name">Hassan Afzal</h3>
+              <p class="team-bio">Senior system architect with 8+ years building enterprise architectures and
+                low-latency infrastructure design, Go frameworks, and scalable cloud engines.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer & Contact Form Wrap -->
+  <div class="footer-wrap" id="contact">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-left">
+          <div class="footer-eyebrow"><span class="pulse-dot"></span> Get In Touch</div>
+          <h2 class="footer-heading">
+            Let's Launch<br>Your Journey
+          </h2>
+          <div class="curve-svg-container">
+            <svg class="curve-svg" viewBox="0 0 500 120" preserveAspectRatio="none">
+              <path id="footer-arrow-path" d="M10 80 C 150 10, 350 110, 480 30" />
+              <path d="M465 20 L480 30 L460 45" stroke="var(--accent-lavender)" stroke-width="3" fill="none" />
+            </svg>
+          </div>
+          <div class="footer-contact-info">
+            <p>We provide complimentary technical advice. Get customized consultations on Django & .NET web
+              applications, ERPs, CRMs, or system scaling needs.</p>
+            <div class="footer-contact-details">
+              <a href="mailto:hatechlabs.me@gmail.com" class="contact-detail-card">
+                <div class="contact-detail-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <span class="contact-detail-text">hatechlabs.me@gmail.com</span>
+              </a>
+              <a href="tel:+923001234567" class="contact-detail-card">
+                <div class="contact-detail-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </div>
+                <span class="contact-detail-text">+92 300 1234567</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-right">
+          <div class="contact-form-container">
+            <form id="contact-form" action="https://formspree.io/f/mzepbqzv" method="POST">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" class="form-label">Full Name</label>
+                  <input type="text" id="name" name="name" class="form-input" placeholder="e.g. John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label for="email" class="form-label">Work Email</label>
+                  <input type="email" id="email" name="email" class="form-input" placeholder="john@company.com"
+                    required>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone" class="form-label">Phone / WhatsApp</label>
+                  <input type="tel" id="phone" name="phone" class="form-input" placeholder="+92 300 1234567">
+                </div>
+                <div class="form-group">
+                  <label for="service" class="form-label">How can we help?</label>
+                  <select id="service" name="service" class="form-input form-select" required>
+                    <option value="" disabled selected>Select service needed...</option>
+                    <option value="Django & .NET Web Apps">Django &amp; .NET Web Applications</option>
+                    <option value="Custom ERP & CRM Systems">Custom ERP &amp; CRM Systems</option>
+                    <option value="Custom Software Solutions">Custom Software Solutions</option>
+                    <option value="Cloud & Mobile Systems">Cloud &amp; Mobile Applications</option>
+                    <option value="Dedicated Developer Pods">Dedicated Developer Pods</option>
+                    <option value="General Consulting">General Consulting</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Estimated Budget Range</label>
+                <div class="budget-options">
+                  <label class="budget-pill">
+                    <input type="radio" name="budget" value="< $5,000" checked>
+                    <span>&lt; $5k</span>
+                  </label>
+                  <label class="budget-pill">
+                    <input type="radio" name="budget" value="$5,000 - $15,000">
+                    <span>$5k - $15k</span>
+                  </label>
+                  <label class="budget-pill">
+                    <input type="radio" name="budget" value="$15,000 - $50,000">
+                    <span>$15k - $50k</span>
+                  </label>
+                  <label class="budget-pill">
+                    <input type="radio" name="budget" value="$50,000+">
+                    <span>$50k+</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Project Details</label>
+                <textarea id="message" name="message" class="form-input"
+                  placeholder="Tell us about your project goals, technical requirements, or timeline..."
+                  required></textarea>
+              </div>
+
+              <button type="submit" class="solid-btn form-submit-btn"
+                style="background-color: var(--accent-lavender); color: white; border-color: var(--accent-lavender);">Send
+                Inquiry</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer-bottom">
+        <div class="footer-bottom-col">
+          <a href="index.html" class="logo footer-logo" style="color: var(--text-light);">
+            <img src="images/hatechlabs-logo.png" alt="Hatech Labs Logo">
+            <span class="typing-text" data-text="hatechlabs">hatechlabs</span><span class="typing-cursor"></span>
+          </a>
+          <p class="footer-tagline">From code to strategy, we've got you.</p>
+          <p style="margin-top: 8px; font-size: 13px; color: var(--text-light-secondary); line-height: 1.5;">Next-gen
+            digital system architectures engineered for rapid scaling.</p>
+        </div>
+        <div class="footer-bottom-col">
+          <h4>Pages</h4>
+          <ul class="footer-bottom-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="cases.html">Cases</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-bottom-col">
+          <h4>Capabilities</h4>
+          <ul class="footer-bottom-links">
+            <li><a href="services.html#engineering">Django &amp; .NET Apps</a></li>
+            <li><a href="services.html#cloud">Custom ERP &amp; CRM</a></li>
+            <li><a href="services.html#engineering">Custom Solutions</a></li>
+            <li><a href="services.html#cloud">Cloud Infrastructure</a></li>
+          </ul>
+        </div>
+        <div class="footer-bottom-col">
+          <h4>Socials</h4>
+          <ul class="footer-bottom-links">
+            <li><a href="https://www.linkedin.com/company/hatechlabs" target="_blank">LinkedIn</a></li>
+            <li><a href="https://www.facebook.com/hatechlabs" target="_blank">Facebook</a></li>
+            <li><a href="https://x.com/hatechlabs" target="_blank">X / Twitter</a></li>
+            <li><a href="https://www.instagram.com/hatechlabs.me/" target="_blank">Instagram</a></li>
+          </ul>
+        </div>
+      </footer>
+
+      <div class="footer-end">
+        <p>&copy; 2026 Hatech Labs. All rights reserved.</p>
+        <div class="footer-legal-links">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+        </div>
+        <button class="scroll-top-btn" id="scroll-top-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 19V5M5 12L12 5L19 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+
+</html>

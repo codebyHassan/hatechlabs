@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <rect width="400" height="400" fill="#121212"/>
+  <rect width="400" height="400" fill="url(#grid)" />
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+  <!-- Mobile Device Wireframe -->
+  <rect x="130" y="80" width="140" height="240" rx="16" stroke="#2563EB" stroke-width="2.5" fill="none" />
+  <!-- Screen internal -->
+  <rect x="140" y="100" width="120" height="200" rx="4" stroke="rgba(255,255,255,0.1)" stroke-width="1.5" fill="none" />
+  <!-- UI elements inside phone -->
+  <circle cx="200" cy="140" r="20" stroke="#2563EB" stroke-width="1.5" fill="none" />
+  <line x1="160" y1="180" x2="240" y2="180" stroke="rgba(255,255,255,0.15)" stroke-width="2" />
+  <line x1="170" y1="195" x2="230" y2="195" stroke="rgba(255,255,255,0.15)" stroke-width="2" />
+  
+  <rect x="160" y="220" width="80" height="24" rx="12" stroke="#2563EB" stroke-width="1.5" fill="none" />
+  
+  <text x="30" y="360" fill="rgba(255,255,255,0.3)" font-family="monospace" font-size="12">MODULE: MOBILE_DEVELOPMENT</text>
+  <text x="30" y="380" fill="rgba(255,255,255,0.3)" font-family="monospace" font-size="12">STACK: FLUTTER // SWIFT // KOTLIN</text>
+</svg>

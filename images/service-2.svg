@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <rect width="400" height="400" fill="#121212"/>
+  <rect width="400" height="400" fill="url(#grid)" />
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  
+  <!-- Cloud Line Art -->
+  <path d="M150 240 A40 40 0 0 1 150 160 A50 50 0 0 1 250 150 A45 45 0 0 1 270 240 Z" stroke="#2563EB" stroke-width="2.5" fill="none"/>
+  
+  <!-- Cluster Nodes -->
+  <circle cx="200" cy="200" r="4" fill="#2563EB" />
+  <line x1="200" y1="200" x2="160" y2="230" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
+  <line x1="200" y1="200" x2="240" y2="230" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
+  <line x1="200" y1="200" x2="200" y2="155" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" />
+  
+  <!-- Tech Details -->
+  <text x="30" y="360" fill="rgba(255,255,255,0.3)" font-family="monospace" font-size="12">MODULE: CLOUD_DEVOPS</text>
+  <text x="30" y="380" fill="rgba(255,255,255,0.3)" font-family="monospace" font-size="12">INFRA: K8S // TERRAFORM // AWS</text>
+</svg>

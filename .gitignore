@@ -1,0 +1,7 @@
+# Raw media and duplicate backup folders
+feed video/
+old source/
+
+# OS metadata
+.DS_Store
+Thumbs.db

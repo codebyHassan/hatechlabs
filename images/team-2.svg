@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <rect width="100" height="100" fill="#A7F3D0"/>
+  <!-- Stylized avatar outline -->
+  <circle cx="50" cy="40" r="18" fill="#1A1A1A" />
+  <path d="M25 80 C25 60, 75 60, 75 80 Z" fill="#1A1A1A" />
+  <!-- Tech nodes overlay -->
+  <line x1="50" y1="10" x2="50" y2="90" stroke="white" stroke-width="0.5" stroke-dasharray="2 2" />
+  <circle cx="50" cy="20" r="3" fill="#2563EB" stroke="#1A1A1A" stroke-width="0.8" />
+  <circle cx="50" cy="80" r="3" fill="#2563EB" stroke="#1A1A1A" stroke-width="0.8" />
+</svg>
