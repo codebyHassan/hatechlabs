@@ -50,68 +50,6 @@
     "url": "https://hatechlabs.me/services.html"
   }
   </script>
-  <style>
-    .services-hero {
-      padding-top: 180px;
-      min-height: 50vh;
-      display: flex;
-      align-items: center;
-    }
-
-    .service-detail-section {
-      border-top: 1px solid var(--border-color);
-      padding: 100px 0;
-    }
-
-    .service-detail-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 60px;
-      align-items: center;
-    }
-
-    .service-detail-grid.reverse {
-      direction: rtl;
-    }
-
-    .service-detail-grid.reverse .service-detail-left {
-      direction: ltr;
-    }
-
-    .tech-stack-section {
-      background-color: white;
-      padding: 80px 0;
-      border-top: 1px solid var(--border-color);
-      border-bottom: 1px solid var(--border-color);
-    }
-
-    .tech-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-      gap: 20px;
-      margin-top: 40px;
-    }
-
-    .tech-card {
-      background-color: var(--bg-primary);
-      padding: 24px;
-      border-radius: 16px;
-      text-align: center;
-      border: 1px solid rgba(26, 26, 26, 0.05);
-      transition: var(--transition-smooth);
-    }
-
-    .tech-card:hover {
-      background-color: var(--accent-lavender);
-      transform: translateY(-5px);
-    }
-
-    .tech-icon {
-      font-size: 24px;
-      margin-bottom: 12px;
-      font-weight: bold;
-    }
-  </style>
 </head>
 
 <body>
@@ -131,22 +69,65 @@
   <div class="custom-cursor" id="custom-cursor"></div>
   <div class="cursor-follower" id="cursor-follower"></div>
 
-  <!-- Sticky Header Navigation -->
+  <!-- Redesigned Sticky Header Navigation -->
+    <!-- Redesigned Sticky Header Navigation -->
   <header class="site-header">
-    <a href="index.html" class="logo" aria-label="Hatech Labs Home">
-      <img src="images/blackandwhitelogo.png" alt="Hatech Labs Logo" class="navbar-favicon">
-    </a>
-    <nav class="header-nav">
-      <a href="index.html" class="link-btn">Home</a>
-      <a href="services.html" class="link-btn">Services</a>
-      <a href="cases.html" class="link-btn">Cases</a>
-      <a href="about.html" class="link-btn">About</a>
-      <a href="contact.html" class="link-btn">Contact</a>
-    </nav>
-    <div class="header-actions">
-      <a href="contact.html" class="solid-btn">Let's connect</a>
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Hatech Labs Home">
+        <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo" class="navbar-favicon">
+      </a>
+      <nav class="header-nav" aria-label="Main Navigation">
+        <a href="index.html" class="link-btn ">Home</a>
+        <a href="services.html" class="link-btn active">Services</a>
+        <a href="cases.html" class="link-btn ">Cases</a>
+        <a href="about.html" class="link-btn ">About</a>
+        <a href="contact.html" class="link-btn ">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="nav-contact-pill" aria-label="Let's Connect">
+          <span class="contact-pill-dot"></span>
+          <span>Let's connect</span>
+        </a>
+      </div>
     </div>
   </header>
+
+  <!-- Floating Sticky Left Social Sidebar (Fully Animated) -->
+  <aside class="sticky-left-social" aria-label="Social Media Links">
+    <a href="https://www.linkedin.com/company/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn linkedin" aria-label="LinkedIn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.67 1.67 0 1 0 0-3.34 1.67 1.67 0 0 0 0 3.34m1.39 9.74v-8.37H5.07v8.37h2.78z"/>
+      </svg>
+      <span class="social-tooltip">LinkedIn</span>
+    </a>
+    <a href="https://www.facebook.com/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn facebook" aria-label="Facebook">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12z"/>
+      </svg>
+      <span class="social-tooltip">Facebook</span>
+    </a>
+    <a href="https://x.com/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn twitter" aria-label="X / Twitter">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+      </svg>
+      <span class="social-tooltip">X / Twitter</span>
+    </a>
+    <a href="https://www.instagram.com/hatechlabs.me/" target="_blank" rel="noopener noreferrer" class="social-stick-btn instagram" aria-label="Instagram">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+      </svg>
+      <span class="social-tooltip">Instagram</span>
+    </a>
+    <a href="mailto:info@hatechlabs.me" class="social-stick-btn email" aria-label="Email Us">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+      </svg>
+      <span class="social-tooltip">Email Us</span>
+    </a>
+  </aside>
 
   <!-- Bottom Floating Navigation Bar -->
   <div class="bottom-nav-container">
@@ -177,13 +158,27 @@
   <main>
 
     <!-- Services Hero Section -->
-    <section class="services-hero">
+    <section class="services-hero subpage-hero">
+      <div class="hero-stage-bg" aria-hidden="true">
+        <div class="hero-radial-glow"></div>
+        <div class="hero-grid-lines"></div>
+        <div class="hero-crosshair ch-tl">+</div>
+        <div class="hero-crosshair ch-tr">+</div>
+      </div>
       <div class="container">
-        <h1 class="hero-title" style="margin-bottom: 20px;">Django, .NET, ERPs &<br>Custom Solutions</h1>
-        <p class="hero-desc" style="max-width: 650px;">
+        <div class="hero-badge-pill">
+          <span>Services</span>
+        </div>
+        <h1 class="hero-title">Django, .NET, ERPs &amp;<br><span class="text-muted">Custom Solutions</span></h1>
+        <p class="hero-desc">
           WE ENGINEER HIGH-PERFORMANCE DJANGO WEB APPS, ENTERPRISE .NET SYSTEMS, CUSTOM ERPS, CRMS, AND BESPOKE SOFTWARE
           SOLUTIONS FOR SCALABLE BUSINESS OPERATIONS.
         </p>
+        <div class="subpage-hero-pills">
+          <a href="#engineering" class="subpage-anchor-pill">Django &amp; .NET</a>
+          <a href="#cloud" class="subpage-anchor-pill">ERP &amp; CRM Systems</a>
+          <a href="#tech-stack" class="subpage-anchor-pill">Core Tech Stack</a>
+        </div>
       </div>
     </section>
 
@@ -192,69 +187,89 @@
       <div class="container">
         <div class="service-detail-grid">
           <div class="service-detail-left">
-            <div class="section-tag-vertical" style="writing-mode: horizontal-tb; margin-bottom: 16px;">Service 01</div>
-            <h2 class="about-title" style="margin-bottom: 24px;">Django & .NET Web Applications</h2>
-            <p class="about-desc" style="font-size: 16px; margin-bottom: 24px;">
+            <div class="service-num-badge">01</div>
+            <h2 class="about-title" style="margin-bottom: 20px;">Django &amp; .NET Web Applications</h2>
+            <p class="about-desc" style="font-size: 16px;">
               From high-concurrency Python/Django web backends to robust enterprise C#/.NET Core microservices, we build
               scalable web applications designed for security, fast database queries, and clean architecture.
             </p>
-            <ul class="process-bullets" style="margin-bottom: 30px;">
+            <ul class="service-detail-bullets">
               <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="3" />
-                </svg> Django & Django REST framework backend engineering</li>
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg> <span>Django &amp; Django REST framework backend engineering</span></li>
               <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="3" />
-                </svg> ASP.NET Core (.NET 8 / 9) enterprise web solutions</li>
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg> <span>ASP.NET Core (.NET 8 / 9) enterprise web solutions</span></li>
               <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="3" />
-                </svg> PostgreSQL & MS SQL Server database architecture & tuning</li>
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg> <span>PostgreSQL &amp; MS SQL Server database architecture &amp; tuning</span></li>
             </ul>
           </div>
           <div class="service-detail-right">
-            <div class="process-illustration">
-              <svg class="process-ill-svg active" viewBox="0 0 200 200">
-                <rect x="30" y="30" width="140" height="140" rx="12" />
-                <line x1="30" y1="70" x2="170" y2="70" />
-                <circle cx="50" cy="50" r="6" fill="#1A1A1A" />
-                <circle cx="65" cy="50" r="6" fill="#1A1A1A" />
-                <circle cx="80" cy="50" r="6" fill="#1A1A1A" />
-                <path d="M60 110 H140 M60 130 H110" />
-              </svg>
+            <div class="service-visual-card">
+              <div class="service-visual-hud">
+                <div class="hud-dots"><span></span><span></span><span></span></div>
+                <span>Backend Architecture</span>
+              </div>
+              <div class="service-visual-body">
+                <svg viewBox="0 0 200 200">
+                  <rect x="25" y="25" width="150" height="150" rx="14" />
+                  <line x1="25" y1="65" x2="175" y2="65" />
+                  <circle cx="48" cy="45" r="5" fill="#ffffff" />
+                  <circle cx="66" cy="45" r="5" fill="rgba(255,255,255,0.4)" />
+                  <circle cx="84" cy="45" r="5" fill="rgba(255,255,255,0.2)" />
+                  <path d="M55 105 H145 M55 128 H115 M55 148 H95" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="service-visual-footer">
+                <span>DJANGO · ASP.NET CORE</span>
+                <span>LATENCY &lt; 40MS</span>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="service-detail-section" id="cloud">
+    <section class="service-detail-section alt-bg" id="cloud">
       <div class="container">
         <div class="service-detail-grid reverse">
           <div class="service-detail-left">
-            <div class="section-tag-vertical" style="writing-mode: horizontal-tb; margin-bottom: 16px;">Service 02</div>
-            <h2 class="about-title" style="margin-bottom: 24px;">Custom ERP & CRM Systems</h2>
-            <p class="about-desc" style="font-size: 16px; margin-bottom: 24px;">
+            <div class="service-num-badge">02</div>
+            <h2 class="about-title" style="margin-bottom: 20px;">Custom ERP &amp; CRM Systems</h2>
+            <p class="about-desc" style="font-size: 16px;">
               We architect custom Enterprise Resource Planning (ERP) and Customer Relationship Management (CRM)
               solutions tailored specifically to your company's operational workflows, inventory control, and sales
               funnels.
             </p>
-            <ul class="process-bullets" style="margin-bottom: 30px;">
+            <ul class="service-detail-bullets">
               <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="3" />
-                </svg> Tailored ERP modules (Inventory, Supply Chain, Accounting)</li>
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg> <span>Tailored ERP modules (Inventory, Supply Chain, Accounting)</span></li>
               <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="3" />
-                </svg> Custom CRM dashboards, lead tracking & automated client portals</li>
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg> <span>Custom CRM dashboards, lead tracking &amp; automated client portals</span></li>
               <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="3" />
-                </svg> Role-based access control (RBAC) & enterprise security</li>
+                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg> <span>Role-based access control (RBAC) &amp; enterprise security</span></li>
             </ul>
           </div>
           <div class="service-detail-right">
-            <div class="process-illustration">
-              <svg class="process-ill-svg active" viewBox="0 0 200 200">
-                <path d="M50 140 A 40 40 0 0 1 70 60 A 50 50 0 0 1 150 70 A 40 40 0 0 1 150 140 Z" />
-                <path d="M90 100 L110 80 L130 100 M110 80 V120" stroke-width="2" />
-              </svg>
+            <div class="service-visual-card">
+              <div class="service-visual-hud">
+                <div class="hud-dots"><span></span><span></span><span></span></div>
+                <span>Enterprise Operations</span>
+              </div>
+              <div class="service-visual-body">
+                <svg viewBox="0 0 200 200">
+                  <path d="M45 140 A 40 40 0 0 1 65 60 A 50 50 0 0 1 148 70 A 40 40 0 0 1 148 140 Z" />
+                  <path d="M85 105 L105 85 L125 105 M105 85 V125" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="service-visual-footer">
+                <span>RBAC · REALTIME SYNC</span>
+                <span>99.9% UPTIME</span>
+              </div>
             </div>
           </div>
         </div>
@@ -262,44 +277,51 @@
     </section>
 
     <!-- Technology Stack Section -->
-    <section class="tech-stack-section">
+    <section class="tech-stack-section" id="tech-stack">
       <div class="container">
-        <h2 style="font-size: clamp(28px, 3vw, 44px); font-weight: 800; letter-spacing: -1.5px; text-align: center;">Our
-          Core Technology Stack</h2>
+        <div style="text-align: center;">
+          <div class="section-eyebrow">Technology</div>
+          <h2 style="font-size: clamp(30px, 3.6vw, 48px); font-weight: 800; letter-spacing: -0.03em; color: #ffffff;">Our
+            Core Technology Stack</h2>
+        </div>
         <div class="tech-grid">
           <div class="tech-card">
-            <div class="tech-icon" style="color: #092E20;">Django</div>
-            <p style="font-size: 13px; font-weight: 600;">Python & REST Framework</p>
+            <div class="tech-icon">Django</div>
+            <p>Python &amp; REST Framework</p>
+            <span class="tech-tag-micro">Backend</span>
           </div>
           <div class="tech-card">
-            <div class="tech-icon" style="color: #512BD4;">.NET</div>
-            <p style="font-size: 13px; font-weight: 600;">ASP.NET Core & C#</p>
+            <div class="tech-icon">.NET</div>
+            <p>ASP.NET Core &amp; C#</p>
+            <span class="tech-tag-micro">Enterprise</span>
           </div>
           <div class="tech-card">
-            <div class="tech-icon" style="color: #2563EB;">ERP & CRM</div>
-            <p style="font-size: 13px; font-weight: 600;">Custom Business Engines</p>
+            <div class="tech-icon">ERP &amp; CRM</div>
+            <p>Custom Business Engines</p>
+            <span class="tech-tag-micro">Operations</span>
           </div>
           <div class="tech-card">
-            <div class="tech-icon" style="color: #336791;">PostgreSQL</div>
-            <p style="font-size: 13px; font-weight: 600;">MS SQL & Relational DBs</p>
+            <div class="tech-icon">PostgreSQL</div>
+            <p>MS SQL &amp; Relational DBs</p>
+            <span class="tech-tag-micro">Data Layer</span>
           </div>
           <div class="tech-card">
-            <div class="tech-icon" style="color: #61DAFB;">React / Next.js</div>
-            <p style="font-size: 13px; font-weight: 600;">Modern Web Interfaces</p>
+            <div class="tech-icon">React / Next.js</div>
+            <p>Modern Web Interfaces</p>
+            <span class="tech-tag-micro">Frontend</span>
           </div>
           <div class="tech-card">
-            <div class="tech-icon" style="color: #FF9900;">Azure & AWS</div>
-            <p style="font-size: 13px; font-weight: 600;">Cloud Infrastructure</p>
+            <div class="tech-icon">Azure &amp; AWS</div>
+            <p>Cloud Infrastructure</p>
+            <span class="tech-tag-micro">Cloud &amp; DevOps</span>
           </div>
         </div>
       </div>
     </section>
 
-  </main>
-
-  <!-- Footer & Contact Form Wrap -->
-  <div class="footer-wrap" id="contact">
-    <div class="container">
+      <!-- Contact Form Section (Above Sticky Footer) -->
+    <section class="contact-cta-section" id="contact">
+      <div class="container">
       <div class="footer-top-grid">
         <div class="footer-left">
           <div class="footer-eyebrow"><span class="pulse-dot"></span> Get In Touch</div>
@@ -316,7 +338,7 @@
             <p>We provide complimentary technical advice. Get customized consultations on Django & .NET web
               applications, ERPs, CRMs, or system scaling needs.</p>
             <div class="footer-contact-details">
-              <a href="mailto:hatechlabs.me@gmail.com" class="contact-detail-card">
+              <a href="mailto:info@hatechlabs.me" class="contact-detail-card">
                 <div class="contact-detail-icon">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     stroke-linecap="round" stroke-linejoin="round">
@@ -324,7 +346,7 @@
                     <polyline points="22,6 12,13 2,6" />
                   </svg>
                 </div>
-                <span class="contact-detail-text">hatechlabs.me@gmail.com</span>
+                <span class="contact-detail-text">info@hatechlabs.me</span>
               </a>
               <a href="tel:+923001234567" class="contact-detail-card">
                 <div class="contact-detail-icon">
@@ -402,18 +424,24 @@
                   required></textarea>
               </div>
 
-              <button type="submit" class="solid-btn form-submit-btn"
-                style="background-color: var(--accent-lavender); color: white; border-color: var(--accent-lavender);">Send
+              <button type="submit" class="solid-btn form-submit-btn">Send
                 Inquiry</button>
             </form>
           </div>
         </div>
       </div>
+      </div>
+    </section>
 
+  </main>
+
+  <!-- Footer & Contact Form Wrap -->
+  <div class="footer-wrap">
+    <div class="container">
       <footer class="footer-bottom">
         <div class="footer-bottom-col">
           <a href="index.html" class="logo footer-logo" style="color: var(--text-light);">
-            <img src="images/hatechlabs-logo.png" alt="Hatech Labs Logo">
+            <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo">
             <span class="typing-text" data-text="hatechlabs">hatechlabs</span><span class="typing-cursor"></span>
           </a>
           <p class="footer-tagline">From code to strategy, we've got you.</p>

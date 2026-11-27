@@ -49,110 +49,6 @@
     }
   }
   </script>
-  <style>
-    .cases-hero {
-      padding-top: 180px;
-      min-height: 40vh;
-      display: flex;
-      align-items: center;
-    }
-
-    .filter-container {
-      display: flex;
-      gap: 12px;
-      margin-bottom: 60px;
-      flex-wrap: wrap;
-    }
-
-    .filter-btn {
-      border: 1px solid var(--border-color);
-      padding: 10px 24px;
-      border-radius: 30px;
-      font-size: 14px;
-      font-weight: 600;
-      transition: var(--transition-fast);
-    }
-
-    .filter-btn.active,
-    .filter-btn:hover {
-      background-color: var(--text-primary);
-      color: var(--bg-primary);
-      border-color: var(--text-primary);
-    }
-
-    .cases-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 40px;
-      margin-bottom: 100px;
-    }
-
-    .grid-card {
-      border-radius: 24px;
-      overflow: hidden;
-      border: 1px solid var(--border-color);
-      background-color: white;
-      transition: var(--transition-smooth);
-    }
-
-    .grid-card:hover {
-      transform: translateY(-10px);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
-    }
-
-    .grid-card-img-wrap {
-      height: 300px;
-      overflow: hidden;
-      position: relative;
-    }
-
-    .grid-card-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .grid-card:hover .grid-card-img {
-      transform: scale(1.05);
-    }
-
-    .grid-card-info {
-      padding: 30px;
-    }
-
-    .grid-card-meta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 15px;
-    }
-
-    .grid-card-logo {
-      font-size: 20px;
-      font-weight: 800;
-      letter-spacing: -0.5px;
-    }
-
-    .grid-card-title {
-      font-size: 24px;
-      font-weight: 700;
-      letter-spacing: -0.5px;
-      margin-bottom: 12px;
-    }
-
-    .grid-card-desc {
-      font-size: 15px;
-      line-height: 1.5;
-      color: var(--text-secondary);
-    }
-
-    @media (max-width: 768px) {
-      .cases-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
 </head>
 
 <body>
@@ -172,22 +68,65 @@
   <div class="custom-cursor" id="custom-cursor"></div>
   <div class="cursor-follower" id="cursor-follower"></div>
 
-  <!-- Sticky Header Navigation -->
+  <!-- Redesigned Sticky Header Navigation -->
+    <!-- Redesigned Sticky Header Navigation -->
   <header class="site-header">
-    <a href="index.html" class="logo" aria-label="Hatech Labs Home">
-      <img src="images/blackandwhitelogo.png" alt="Hatech Labs Logo" class="navbar-favicon">
-    </a>
-    <nav class="header-nav">
-      <a href="index.html" class="link-btn">Home</a>
-      <a href="services.html" class="link-btn">Services</a>
-      <a href="cases.html" class="link-btn">Cases</a>
-      <a href="about.html" class="link-btn">About</a>
-      <a href="contact.html" class="link-btn">Contact</a>
-    </nav>
-    <div class="header-actions">
-      <a href="contact.html" class="solid-btn">Let's connect</a>
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Hatech Labs Home">
+        <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo" class="navbar-favicon">
+      </a>
+      <nav class="header-nav" aria-label="Main Navigation">
+        <a href="index.html" class="link-btn ">Home</a>
+        <a href="services.html" class="link-btn ">Services</a>
+        <a href="cases.html" class="link-btn active">Cases</a>
+        <a href="about.html" class="link-btn ">About</a>
+        <a href="contact.html" class="link-btn ">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="nav-contact-pill" aria-label="Let's Connect">
+          <span class="contact-pill-dot"></span>
+          <span>Let's connect</span>
+        </a>
+      </div>
     </div>
   </header>
+
+  <!-- Floating Sticky Left Social Sidebar (Fully Animated) -->
+  <aside class="sticky-left-social" aria-label="Social Media Links">
+    <a href="https://www.linkedin.com/company/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn linkedin" aria-label="LinkedIn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.67 1.67 0 1 0 0-3.34 1.67 1.67 0 0 0 0 3.34m1.39 9.74v-8.37H5.07v8.37h2.78z"/>
+      </svg>
+      <span class="social-tooltip">LinkedIn</span>
+    </a>
+    <a href="https://www.facebook.com/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn facebook" aria-label="Facebook">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12z"/>
+      </svg>
+      <span class="social-tooltip">Facebook</span>
+    </a>
+    <a href="https://x.com/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn twitter" aria-label="X / Twitter">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+      </svg>
+      <span class="social-tooltip">X / Twitter</span>
+    </a>
+    <a href="https://www.instagram.com/hatechlabs.me/" target="_blank" rel="noopener noreferrer" class="social-stick-btn instagram" aria-label="Instagram">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+      </svg>
+      <span class="social-tooltip">Instagram</span>
+    </a>
+    <a href="mailto:info@hatechlabs.me" class="social-stick-btn email" aria-label="Email Us">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+      </svg>
+      <span class="social-tooltip">Email Us</span>
+    </a>
+  </aside>
 
   <!-- Bottom Floating Navigation Bar -->
   <div class="bottom-nav-container">
@@ -218,17 +157,26 @@
   <main>
 
     <!-- Cases Hero -->
-    <section class="cases-hero">
+    <section class="cases-hero subpage-hero">
+      <div class="hero-stage-bg" aria-hidden="true">
+        <div class="hero-radial-glow"></div>
+        <div class="hero-grid-lines"></div>
+        <div class="hero-crosshair ch-tl">+</div>
+        <div class="hero-crosshair ch-tr">+</div>
+      </div>
       <div class="container">
-        <h1 class="hero-title" style="margin-bottom: 20px;">Selected Cases</h1>
-        <p class="hero-desc" style="max-width: 600px;">
+        <div class="hero-badge-pill">
+          <span>Case Studies</span>
+        </div>
+        <h1 class="hero-title">Selected <span class="text-muted">Cases</span></h1>
+        <p class="hero-desc">
           EXPLORE ENTERPRISE ARCHITECTURES ENGINEERED BY OUR PAKISTANI TEAM TO ACHIEVE GLOBAL HYPER-SCALE.
         </p>
       </div>
     </section>
 
     <!-- Project List with Filters -->
-    <section style="padding: 0 0 100px 0;">
+    <section class="cases-showcase-section">
       <div class="container">
 
         <!-- Filters -->
@@ -310,11 +258,9 @@
       </div>
     </section>
 
-  </main>
-
-  <!-- Footer & Contact Form Wrap -->
-  <div class="footer-wrap" id="contact">
-    <div class="container">
+      <!-- Contact Form Section (Above Sticky Footer) -->
+    <section class="contact-cta-section" id="contact">
+      <div class="container">
       <div class="footer-top-grid">
         <div class="footer-left">
           <div class="footer-eyebrow"><span class="pulse-dot"></span> Get In Touch</div>
@@ -331,7 +277,7 @@
             <p>We provide complimentary technical advice. Get customized consultations on Django & .NET web
               applications, ERPs, CRMs, or system scaling needs.</p>
             <div class="footer-contact-details">
-              <a href="mailto:hatechlabs.me@gmail.com" class="contact-detail-card">
+              <a href="mailto:info@hatechlabs.me" class="contact-detail-card">
                 <div class="contact-detail-icon">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                     stroke-linecap="round" stroke-linejoin="round">
@@ -339,7 +285,7 @@
                     <polyline points="22,6 12,13 2,6" />
                   </svg>
                 </div>
-                <span class="contact-detail-text">hatechlabs.me@gmail.com</span>
+                <span class="contact-detail-text">info@hatechlabs.me</span>
               </a>
               <a href="tel:+923001234567" class="contact-detail-card">
                 <div class="contact-detail-icon">
@@ -417,18 +363,24 @@
                   required></textarea>
               </div>
 
-              <button type="submit" class="solid-btn form-submit-btn"
-                style="background-color: var(--accent-lavender); color: white; border-color: var(--accent-lavender);">Send
+              <button type="submit" class="solid-btn form-submit-btn">Send
                 Inquiry</button>
             </form>
           </div>
         </div>
       </div>
+      </div>
+    </section>
 
+  </main>
+
+  <!-- Footer & Contact Form Wrap -->
+  <div class="footer-wrap">
+    <div class="container">
       <footer class="footer-bottom">
         <div class="footer-bottom-col">
           <a href="index.html" class="logo footer-logo" style="color: var(--text-light);">
-            <img src="images/hatechlabs-logo.png" alt="Hatech Labs Logo">
+            <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo">
             <span class="typing-text" data-text="hatechlabs">hatechlabs</span><span class="typing-cursor"></span>
           </a>
           <p class="footer-tagline">From code to strategy, we've got you.</p>

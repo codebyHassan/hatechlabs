@@ -49,49 +49,6 @@
     }
   }
   </script>
-  <style>
-    .contact-hero {
-      padding-top: 180px;
-      min-height: 80vh;
-      display: flex;
-      align-items: center;
-    }
-
-    .faq-section {
-      padding: 100px 0;
-      border-top: 1px solid var(--border-color);
-    }
-
-    .faq-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 60px;
-    }
-
-    .faq-item {
-      margin-bottom: 30px;
-    }
-
-    .faq-q {
-      font-size: 18px;
-      font-weight: 700;
-      margin-bottom: 12px;
-      letter-spacing: -0.5px;
-    }
-
-    .faq-a {
-      font-size: 15px;
-      line-height: 1.6;
-      color: var(--text-secondary);
-    }
-
-    @media (max-width: 768px) {
-      .faq-grid {
-        grid-template-columns: 1fr;
-        gap: 30px;
-      }
-    }
-  </style>
 </head>
 
 <body>
@@ -111,22 +68,74 @@
   <div class="custom-cursor" id="custom-cursor"></div>
   <div class="cursor-follower" id="cursor-follower"></div>
 
-  <!-- Sticky Header Navigation -->
+  <!-- Redesigned Sticky Header Navigation -->
+  <!-- Redesigned Sticky Header Navigation -->
   <header class="site-header">
-    <a href="index.html" class="logo" aria-label="Hatech Labs Home">
-      <img src="images/blackandwhitelogo.png" alt="Hatech Labs Logo" class="navbar-favicon">
-    </a>
-    <nav class="header-nav">
-      <a href="index.html" class="link-btn">Home</a>
-      <a href="services.html" class="link-btn">Services</a>
-      <a href="cases.html" class="link-btn">Cases</a>
-      <a href="about.html" class="link-btn">About</a>
-      <a href="contact.html" class="link-btn">Contact</a>
-    </nav>
-    <div class="header-actions">
-      <a href="contact.html" class="solid-btn">Let's connect</a>
+    <div class="header-inner">
+      <a href="index.html" class="logo" aria-label="Hatech Labs Home">
+        <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo" class="navbar-favicon">
+      </a>
+      <nav class="header-nav" aria-label="Main Navigation">
+        <a href="index.html" class="link-btn ">Home</a>
+        <a href="services.html" class="link-btn ">Services</a>
+        <a href="cases.html" class="link-btn ">Cases</a>
+        <a href="about.html" class="link-btn ">About</a>
+        <a href="contact.html" class="link-btn active">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="contact.html" class="nav-contact-pill" aria-label="Let's Connect">
+          <span class="contact-pill-dot"></span>
+          <span>Let's connect</span>
+        </a>
+      </div>
     </div>
   </header>
+
+  <!-- Floating Sticky Left Social Sidebar (Fully Animated) -->
+  <aside class="sticky-left-social" aria-label="Social Media Links">
+    <a href="https://www.linkedin.com/company/hatechlabs" target="_blank" rel="noopener noreferrer"
+      class="social-stick-btn linkedin" aria-label="LinkedIn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.67 1.67 0 1 0 0-3.34 1.67 1.67 0 0 0 0 3.34m1.39 9.74v-8.37H5.07v8.37h2.78z" />
+      </svg>
+      <span class="social-tooltip">LinkedIn</span>
+    </a>
+    <a href="https://www.facebook.com/hatechlabs" target="_blank" rel="noopener noreferrer"
+      class="social-stick-btn facebook" aria-label="Facebook">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12z" />
+      </svg>
+      <span class="social-tooltip">Facebook</span>
+    </a>
+    <a href="https://x.com/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn twitter"
+      aria-label="X / Twitter">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+      </svg>
+      <span class="social-tooltip">X / Twitter</span>
+    </a>
+    <a href="https://www.instagram.com/hatechlabs.me/" target="_blank" rel="noopener noreferrer"
+      class="social-stick-btn instagram" aria-label="Instagram">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+      </svg>
+      <span class="social-tooltip">Instagram</span>
+    </a>
+    <a href="mailto:info@hatechlabs.me" class="social-stick-btn email" aria-label="Email Us">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+      </svg>
+      <span class="social-tooltip">Email Us</span>
+    </a>
+  </aside>
 
   <!-- Bottom Floating Navigation Bar -->
   <div class="bottom-nav-container">
@@ -157,64 +166,81 @@
   <main>
 
     <!-- Contact Form Section -->
-    <section class="contact-hero" id="contact">
+    <section class="contact-hero subpage-hero" id="contact">
+      <div class="hero-stage-bg" aria-hidden="true">
+        <div class="hero-radial-glow"></div>
+        <div class="hero-grid-lines"></div>
+        <div class="hero-crosshair ch-tl">+</div>
+        <div class="hero-crosshair ch-tr">+</div>
+      </div>
       <div class="container">
-        <div class="footer-top-grid" style="color: var(--text-primary);">
+        <div class="footer-top-grid">
           <div class="footer-left">
-            <h1 class="hero-title"
-              style="font-size: clamp(40px, 5.5vw, 76px); margin-bottom: 20px; line-height: 1.1; letter-spacing: -2px;">
-              Let's build<br>something epic
+            <div class="hero-badge-pill">
+              <span>Contact</span>
+            </div>
+            <h1 class="hero-title">
+              Let's build<br><span class="text-muted">something epic</span>
             </h1>
-            <div class="curve-svg-container" style="height: 100px;">
+            <div class="curve-svg-container" style="height: 90px;">
               <svg class="curve-svg" viewBox="0 0 500 120" preserveAspectRatio="none">
-                <path id="contact-arrow-path" d="M10 80 C 150 10, 350 110, 480 30"
-                  style="stroke: var(--text-primary);" />
-                <path d="M465 20 L480 30 L460 45" stroke="var(--text-primary)" stroke-width="3" fill="none" />
+                <path id="contact-arrow-path" d="M10 80 C 150 10, 350 110, 480 30" />
+                <path d="M465 20 L480 30 L460 45" stroke="var(--accent-lavender)" stroke-width="3" fill="none" />
               </svg>
             </div>
 
-            <div class="footer-contact-info" style="color: var(--text-secondary); margin-top: 30px;">
+            <div class="footer-contact-info">
               <p>We establish flexible pods of developers, DevOps, and testing engineers that integrate into your
                 operations. Innovating from Lahore, Pakistan, serving clients globally. Speak to our lead architect
                 today.</p>
-              <div class="footer-contact-details" style="margin-top: 35px;">
-                <div class="contact-detail-item">
-                  <a href="mailto:hatechlabs.me@gmail.com" class="link-btn">hatechlabs.me@gmail.com</a>
-                </div>
-                <div class="contact-detail-item">
-                  <a href="tel:+923001234567" class="link-btn">+92 300 1234567</a>
-                </div>
+              <div class="footer-contact-details">
+                <a href="mailto:info@hatechlabs.me" class="contact-detail-card">
+                  <div class="contact-detail-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                      <polyline points="22,6 12,13 2,6" />
+                    </svg>
+                  </div>
+                  <span class="contact-detail-text">info@hatechlabs.me</span>
+                </a>
+                <a href="tel:+923001234567" class="contact-detail-card">
+                  <div class="contact-detail-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                  </div>
+                  <span class="contact-detail-text">+92 300 1234567</span>
+                </a>
               </div>
             </div>
           </div>
 
           <div class="footer-right">
-            <!-- Form Card in Light mode -->
-            <div class="contact-form-container light-mode"
-              style="background: white; border: 1px solid var(--border-color); box-shadow: 0 10px 40px rgba(0,0,0,0.03); border-radius: 28px;">
+            <!-- Sleek Obsidian Glass Form Card -->
+            <div class="contact-form-container">
               <form id="contact-form" action="https://formspree.io/f/mzepbqzv" method="POST">
                 <div class="form-row">
                   <div class="form-group">
-                    <label for="name" class="form-label" style="color: var(--text-secondary);">Full Name</label>
-                    <input type="text" id="name" name="name" class="form-input" placeholder="e.g. John Doe"
-                      style="color: var(--text-primary); border-bottom-color: var(--border-color);" required>
+                    <label for="name" class="form-label">Full Name</label>
+                    <input type="text" id="name" name="name" class="form-input" placeholder="e.g. John Doe" required>
                   </div>
                   <div class="form-group">
-                    <label for="email" class="form-label" style="color: var(--text-secondary);">Work Email</label>
+                    <label for="email" class="form-label">Work Email</label>
                     <input type="email" id="email" name="email" class="form-input" placeholder="john@company.com"
-                      style="color: var(--text-primary); border-bottom-color: var(--border-color);" required>
+                      required>
                   </div>
                 </div>
 
                 <div class="form-row">
                   <div class="form-group">
-                    <label for="phone" class="form-label" style="color: var(--text-secondary);">Phone / WhatsApp</label>
-                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="+92 300 1234567"
-                      style="color: var(--text-primary); border-bottom-color: var(--border-color);">
+                    <label for="phone" class="form-label">Phone / WhatsApp</label>
+                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="+92 300 1234567">
                   </div>
                   <div class="form-group">
-                    <label for="service" class="form-label" style="color: var(--text-secondary);">How can we
-                      help?</label>
+                    <label for="service" class="form-label">How can we help?</label>
                     <select id="service" name="service" class="form-input form-select" required>
                       <option value="" disabled selected>Select service needed...</option>
                       <option value="Django & .NET Web Apps">Django &amp; .NET Web Applications</option>
@@ -228,7 +254,7 @@
                 </div>
 
                 <div class="form-group">
-                  <label class="form-label" style="color: var(--text-secondary);">Estimated Budget Range</label>
+                  <label class="form-label">Estimated Budget Range</label>
                   <div class="budget-options">
                     <label class="budget-pill">
                       <input type="radio" name="budget" value="< $5,000" checked>
@@ -250,10 +276,10 @@
                 </div>
 
                 <div class="form-group">
-                  <label for="message" class="form-label" style="color: var(--text-secondary);">Project Details</label>
+                  <label for="message" class="form-label">Project Details</label>
                   <textarea id="message" name="message" class="form-input"
                     placeholder="Tell us about your project goals, technical requirements, or timeline..."
-                    style="color: var(--text-primary); border-bottom-color: var(--border-color);" required></textarea>
+                    required></textarea>
                 </div>
 
                 <button type="submit" class="solid-btn form-submit-btn">Send Inquiry</button>
@@ -267,26 +293,31 @@
     <!-- FAQs Section -->
     <section class="faq-section">
       <div class="container">
-        <h2 style="font-size: clamp(28px, 3.5vw, 48px); font-weight: 800; letter-spacing: -1.5px; margin-bottom: 60px;">
+        <h2
+          style="font-size: clamp(30px, 3.8vw, 50px); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 48px; color: #09090b;">
           Technical FAQs</h2>
 
         <div class="faq-grid">
           <div class="faq-item">
+            <span class="faq-num">01</span>
             <h3 class="faq-q">What engagement models do you offer?</h3>
             <p class="faq-a">We offer a monthly developer subscription model where you get a dedicated team of
               engineers, a tech lead, and a project manager aligned to your milestones.</p>
           </div>
           <div class="faq-item">
+            <span class="faq-num">02</span>
             <h3 class="faq-q">Can you audit our existing platform first?</h3>
             <p class="faq-a">Yes. We regularly perform deep-dive design and technology audits. We scan your codebase,
               API layers, and AWS configurations to highlight optimization targets before writing new lines of code.</p>
           </div>
           <div class="faq-item">
+            <span class="faq-num">03</span>
             <h3 class="faq-q">Do you sign NDAs before projects?</h3>
             <p class="faq-a">Absolutely. All initial discussions and scoping sessions are protected by standard mutual
               NDAs to safeguard your intellectual property.</p>
           </div>
           <div class="faq-item">
+            <span class="faq-num">04</span>
             <h3 class="faq-q">What technology stacks do you support?</h3>
             <p class="faq-a">Our primary core centers on React/Next.js, Flutter, Go, Python, AWS, GCP, and Kubernetes
               architectures. However, we audit and support legacy enterprise setups as well.</p>
@@ -298,12 +329,12 @@
   </main>
 
   <!-- Footer Bottom Details (reduced size since form is already on hero) -->
-  <div class="footer-wrap" style="padding-top: 60px; margin-top: 0;">
+  <div class="footer-wrap" style="padding-top: 112px;">
     <div class="container">
       <footer class="footer-bottom" style="border-top: none;">
         <div class="footer-bottom-col">
           <a href="index.html" class="logo footer-logo" style="color: var(--text-light);">
-            <img src="images/hatechlabs-logo.png" alt="Hatech Labs Logo">
+            <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo">
             <span class="typing-text" data-text="hatechlabs">hatechlabs</span><span class="typing-cursor"></span>
           </a>
           <p class="footer-tagline">From code to strategy, we've got you.</p>
