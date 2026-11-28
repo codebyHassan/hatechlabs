@@ -1841,19 +1841,95 @@ section {
 
 @media (max-width: 768px) {
   main {
-    margin: 0 6px;
-    border-radius: 20px 20px 40px 40px;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
   }
 
   main > section:last-of-type,
   .contact-cta-section {
-    border-bottom-left-radius: 40px;
-    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
   }
 
+  /* Footer un-stuck for mobile view: natural scroll with generous clearance for bottom nav dock */
   .footer-wrap {
-    padding: 96px 0 32px 0;
-    margin-top: -40px;
+    position: relative !important;
+    z-index: 10 !important;
+    margin-top: 0 !important;
+    padding: 48px 0 120px 0 !important;
+    background: #09090b !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .footer-wrap .footer-bottom {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 32px 20px !important;
+    padding: 0 4% !important;
+  }
+
+  .footer-bottom-col:first-child {
+    grid-column: 1 / -1;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 24px;
+  }
+
+  .footer-bottom-col h4 {
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+    color: #ffffff;
+  }
+
+  .footer-bottom-links {
+    gap: 12px;
+  }
+
+  .footer-bottom-links a {
+    font-size: 13.5px;
+    color: rgba(255, 255, 255, 0.65);
+    display: inline-block;
+  }
+
+  .footer-end {
+    margin-top: 36px !important;
+    padding: 24px 4% 0 4% !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 16px !important;
+  }
+
+  .footer-legal-links {
+    justify-content: center !important;
+    gap: 20px !important;
+  }
+
+  .footer-legal-links a {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 13px;
+  }
+
+  .scroll-top-btn {
+    width: 44px !important;
+    height: 44px !important;
+    margin-top: 6px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-bottom-col:nth-child(4) {
+    grid-column: 1 / -1;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .footer-bottom-col:nth-child(4) .footer-bottom-links {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px 20px;
   }
 }
 
@@ -2410,10 +2486,6 @@ textarea.form-input {
   .hero-cards-deck,
   .hero-card {
     transform-style: flat !important;
-  }
-
-  .footer-bottom {
-    grid-template-columns: 1fr;
   }
 
   .site-header {
