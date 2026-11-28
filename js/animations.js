@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
     );
   }
 
-  // --- 1. HERO ENTRANCE: CINEMATIC 3D CARDS EXPLOSION & REASSEMBLY ---
+  // --- 1. HERO ENTRANCE: CINEMATIC 3D CARDS EXPLOSION & REASSEMBLY (PERFORMANCE OPTIMIZED) ---
   initHeroCardExplosion();
 
   function initHeroCardExplosion() {
@@ -48,7 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const w = window.innerWidth;
       const isMobile = w < 768;
       const isTablet = w >= 768 && w < 1024;
-      const mult = isMobile ? 0.42 : (isTablet ? 0.72 : 1.0);
+      const mult = isMobile ? 0.38 : (isTablet ? 0.7 : 1.0);
       const finalXMult = isMobile ? 0.45 : (isTablet ? 0.75 : 1.0);
       const finalYMult = isMobile ? 0.55 : (isTablet ? 0.8 : 1.0);
 
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       heroTl = gsap.timeline({
-        defaults: { ease: 'power3.out' },
+        defaults: { ease: 'power2.out', force3D: true },
         onComplete: () => {
           if (!isParallaxActive) {
             setupParallaxAndHover();
@@ -66,333 +66,262 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       });
 
-      // 1. Initial State (Collapsed Stack)
-      heroTl.set(deck, { transformStyle: 'preserve-3d', perspective: 1400 });
-      
+      // 1. Initial State: Lightweight GPU Layer Setup (Zero CSS Filters)
+      if (isMobile) {
+        heroTl.set(deck, { transformStyle: 'flat', force3D: true });
+        heroTl.set('.hero-card', { force3D: true, transformStyle: 'flat' });
+      } else {
+        heroTl.set(deck, { transformStyle: 'preserve-3d', perspective: 1200, force3D: true });
+        heroTl.set('.hero-card', { force3D: true, transformStyle: 'preserve-3d' });
+      }
+
+      // Initial collapsed card stack positions
       heroTl.set('#cardBrand', {
         x: 0, y: 0, z: 0,
         rotateX: 0, rotateY: 0, rotateZ: 0,
-        scale: 1, opacity: 1, filter: 'brightness(1)'
+        scale: 1, opacity: 1
       });
       heroTl.set('#cardBuild', {
-        x: 2 * mult, y: 3 * mult, z: -15,
+        x: 2 * mult, y: 3 * mult, z: isMobile ? 0 : -12,
         rotateX: 0, rotateY: 0, rotateZ: 0,
-        scale: 0.98, opacity: 0.92, filter: 'brightness(0.92)'
+        scale: 0.98, opacity: 0.92
       });
       heroTl.set('#cardInnovate', {
-        x: 4 * mult, y: 6 * mult, z: -30,
+        x: 4 * mult, y: 6 * mult, z: isMobile ? 0 : -24,
         rotateX: 0, rotateY: 0, rotateZ: 0,
-        scale: 0.96, opacity: 0.85, filter: 'brightness(0.85)'
+        scale: 0.96, opacity: 0.86
       });
       heroTl.set('#cardGrowth', {
-        x: 6 * mult, y: 9 * mult, z: -45,
+        x: 6 * mult, y: 9 * mult, z: isMobile ? 0 : -36,
         rotateX: 0, rotateY: 0, rotateZ: 0,
-        scale: 0.94, opacity: 0.8, filter: 'brightness(0.8)'
+        scale: 0.94, opacity: 0.8
       });
       heroTl.set('#cardVisual', {
-        x: 8 * mult, y: 12 * mult, z: -60,
+        x: 8 * mult, y: 12 * mult, z: isMobile ? 0 : -48,
         rotateX: 0, rotateY: 0, rotateZ: 0,
-        scale: 0.92, opacity: 0.75, filter: 'brightness(0.75)'
+        scale: 0.92, opacity: 0.74
       });
 
-      heroTl.set('.hero-spark', { x: 0, y: 0, z: 0, scale: 0, opacity: 0 });
-      heroTl.set(blastFlare, { scale: 0.1, opacity: 0 });
+      if (blastFlare) {
+        heroTl.set(blastFlare, { scale: 0.1, opacity: 0, force3D: true });
+      }
+
       heroTl.set('.hero-badge-pill, .hero-title-line, .hero-cinematic-desc, .hero-actions-group', {
-        opacity: 0, y: 35
+        opacity: 0, y: 28
       });
 
-      // Phase 1: Rapid Anticipation / Charge-up (0.0s - 0.22s)
+      // Phase 1: Rapid Anticipation (0.14s)
       heroTl.to(deck, {
-        y: -10,
-        duration: 0.22,
+        y: -8,
+        duration: 0.14,
         ease: 'power2.inOut'
-      })
-      .to(blastFlare, {
-        scale: 0.8,
-        opacity: 0.45,
-        duration: 0.22,
-        ease: 'power2.in'
-      }, '<');
+      });
+      if (blastFlare) {
+        heroTl.to(blastFlare, {
+          scale: 0.5,
+          opacity: 0.5,
+          duration: 0.14,
+          ease: 'power2.in'
+        }, '<');
+      }
 
-      // Phase 2: High-Velocity Card Explosion (0.22s - 0.77s)
-      heroTl.to(blastFlare, {
-        scale: 2.8,
-        opacity: 0.95,
-        duration: 0.2,
-        ease: 'expo.out'
-      })
-      .to(blastFlare, {
-        opacity: 0.12,
-        scale: 2.2,
-        duration: 0.45,
-        ease: 'power2.out'
-      }, '-=0.08');
+      // Phase 2: Instant Detonation Burst (0.32s, High Velocity)
+      if (blastFlare) {
+        heroTl.to(blastFlare, {
+          scale: 2.1,
+          opacity: 0.75,
+          duration: 0.2,
+          ease: 'expo.out'
+        }, '>')
+        .to(blastFlare, {
+          opacity: 0.1,
+          scale: 1.6,
+          duration: 0.3,
+          ease: 'power2.out'
+        }, '-=0.06');
+      }
 
-      heroTl.to('#cardBrand', {
-        x: -15 * mult,
-        y: -20 * mult,
-        z: 140,
-        rotateX: 8,
-        rotateY: 6,
-        rotateZ: -4,
-        scale: 1.08,
-        filter: 'brightness(1.05)',
-        duration: 0.55,
-        ease: 'expo.out'
-      }, '<')
-      .to('#cardBuild', {
-        x: -330 * mult,
-        y: -170 * mult,
-        z: 90,
-        rotateX: 14,
-        rotateY: 20,
-        rotateZ: -16,
-        scale: 0.96,
-        opacity: 1,
-        filter: 'brightness(1)',
-        duration: 0.55,
-        ease: 'expo.out'
-      }, '<0.015')
-      .to('#cardInnovate', {
-        x: -290 * mult,
-        y: 160 * mult,
-        z: 70,
-        rotateX: -12,
-        rotateY: -16,
-        rotateZ: 14,
-        scale: 0.93,
-        opacity: 1,
-        filter: 'brightness(1)',
-        duration: 0.58,
-        ease: 'expo.out'
-      }, '<0.015')
-      .to('#cardGrowth', {
-        x: 350 * mult,
-        y: -160 * mult,
-        z: 100,
-        rotateX: 12,
-        rotateY: -22,
-        rotateZ: 18,
-        scale: 0.95,
-        opacity: 1,
-        filter: 'brightness(1)',
-        duration: 0.56,
-        ease: 'expo.out'
-      }, '<0.01')
-      .to('#cardVisual', {
-        x: 320 * mult,
-        y: 175 * mult,
-        z: 60,
-        rotateX: -14,
-        rotateY: 18,
-        rotateZ: -12,
-        scale: 0.94,
-        opacity: 1,
-        filter: 'brightness(1)',
-        duration: 0.58,
-        ease: 'expo.out'
-      }, '<0.01');
+      // Exploded positions
+      if (isMobile) {
+        // Flat 2D explosion on mobile (Zero 3D matrix cost, Solid 60fps)
+        heroTl.to('#cardBrand', { x: 0, y: -15, scale: 1.04, duration: 0.32, ease: 'expo.out' }, '<')
+        .to('#cardBuild', { x: -140 * mult, y: -90 * mult, scale: 0.96, opacity: 1, duration: 0.32, ease: 'expo.out' }, '<0.01')
+        .to('#cardInnovate', { x: -125 * mult, y: 85 * mult, scale: 0.94, opacity: 1, duration: 0.32, ease: 'expo.out' }, '<0.01')
+        .to('#cardGrowth', { x: 145 * mult, y: -80 * mult, scale: 0.95, opacity: 1, duration: 0.32, ease: 'expo.out' }, '<0.01')
+        .to('#cardVisual', { x: 130 * mult, y: 90 * mult, scale: 0.94, opacity: 1, duration: 0.32, ease: 'expo.out' }, '<0.01');
+      } else {
+        // Immersive 3D explosion on desktop
+        heroTl.to('#cardBrand', {
+          x: -12 * mult, y: -16 * mult, z: 120,
+          rotateX: 7, rotateY: 5, rotateZ: -3,
+          scale: 1.06, duration: 0.32, ease: 'expo.out'
+        }, '<')
+        .to('#cardBuild', {
+          x: -300 * mult, y: -155 * mult, z: 80,
+          rotateX: 12, rotateY: 18, rotateZ: -14,
+          scale: 0.95, opacity: 1, duration: 0.32, ease: 'expo.out'
+        }, '<0.01')
+        .to('#cardInnovate', {
+          x: -260 * mult, y: 145 * mult, z: 60,
+          rotateX: -10, rotateY: -14, rotateZ: 12,
+          scale: 0.92, opacity: 1, duration: 0.32, ease: 'expo.out'
+        }, '<0.01')
+        .to('#cardGrowth', {
+          x: 320 * mult, y: -145 * mult, z: 90,
+          rotateX: 10, rotateY: -20, rotateZ: 16,
+          scale: 0.94, opacity: 1, duration: 0.32, ease: 'expo.out'
+        }, '<0.01')
+        .to('#cardVisual', {
+          x: 290 * mult, y: 155 * mult, z: 50,
+          rotateX: -12, rotateY: 16, rotateZ: -10,
+          scale: 0.93, opacity: 1, duration: 0.32, ease: 'expo.out'
+        }, '<0.01');
+      }
 
-      // Sparks Scatter
-      heroTl.to('.spark-1', { x: -420 * mult, y: -240 * mult, scale: 1.3, opacity: 0.9, duration: 0.55, ease: 'expo.out' }, '<')
-      .to('.spark-2', { x: 440 * mult, y: -220 * mult, scale: 1.2, opacity: 0.85, duration: 0.55, ease: 'expo.out' }, '<')
-      .to('.spark-3', { x: -380 * mult, y: 230 * mult, scale: 1.1, opacity: 0.8, duration: 0.56, ease: 'expo.out' }, '<')
-      .to('.spark-4', { x: 410 * mult, y: 240 * mult, scale: 1.2, opacity: 0.85, duration: 0.56, ease: 'expo.out' }, '<')
-      .to('.spark-5', { x: 10 * mult, y: -280 * mult, scale: 0.9, opacity: 0.7, duration: 0.55, ease: 'expo.out' }, '<')
-      .to('.spark-6', { x: -10 * mult, y: 280 * mult, scale: 0.9, opacity: 0.7, duration: 0.55, ease: 'expo.out' }, '<');
+      // Phase 3: Snappy Magnetic Lock into Final Editorial Composition (0.42s)
+      if (isMobile) {
+        heroTl.to('#cardBrand', {
+          x: 0, y: 10 * finalYMult, scale: 1, opacity: 1, duration: 0.38, ease: 'power3.out'
+        })
+        .to('#cardBuild', {
+          x: -140 * finalXMult, y: -95 * finalYMult, scale: 0.91, opacity: 1, duration: 0.38, ease: 'power3.out'
+        }, '<0.015')
+        .to('#cardInnovate', {
+          x: -130 * finalXMult, y: 105 * finalYMult, scale: 0.88, opacity: 1, duration: 0.38, ease: 'power3.out'
+        }, '<0.015')
+        .to('#cardGrowth', {
+          x: 145 * finalXMult, y: -85 * finalYMult, scale: 0.91, opacity: 1, duration: 0.38, ease: 'power3.out'
+        }, '<0.015')
+        .to('#cardVisual', {
+          x: 135 * finalXMult, y: 110 * finalYMult, scale: 0.93, opacity: 1, duration: 0.38, ease: 'power3.out'
+        }, '<0.015');
+      } else {
+        heroTl.to('#cardBrand', {
+          x: 0, y: 10 * finalYMult, z: 35,
+          rotateX: 3, rotateY: -2, rotateZ: 1,
+          scale: 1, opacity: 1, duration: 0.42, ease: 'power3.out'
+        })
+        .to('#cardBuild', {
+          x: -140 * finalXMult, y: -95 * finalYMult, z: 18,
+          rotateX: 5, rotateY: 7, rotateZ: -8,
+          scale: 0.91, opacity: 1, duration: 0.42, ease: 'power3.out'
+        }, '<0.015')
+        .to('#cardInnovate', {
+          x: -130 * finalXMult, y: 105 * finalYMult, z: 12,
+          rotateX: -5, rotateY: 5, rotateZ: 7,
+          scale: 0.88, opacity: 1, duration: 0.42, ease: 'power3.out'
+        }, '<0.015')
+        .to('#cardGrowth', {
+          x: 145 * finalXMult, y: -85 * finalYMult, z: 26,
+          rotateX: 7, rotateY: -8, rotateZ: 10,
+          scale: 0.91, opacity: 1, duration: 0.42, ease: 'power3.out'
+        }, '<0.015')
+        .to('#cardVisual', {
+          x: 135 * finalXMult, y: 110 * finalYMult, z: 20,
+          rotateX: -6, rotateY: -6, rotateZ: -6,
+          scale: 0.93, opacity: 1, duration: 0.42, ease: 'power3.out'
+        }, '<0.015');
+      }
 
-      // Phase 3: Scattered State (Brief Weightless Drift)
-      heroTl.to('.hero-card', {
-        y: '+=8',
-        rotateZ: '+=1',
-        duration: 0.28,
-        ease: 'sine.inOut'
-      }, '-=0.05');
+      // Concurrently: Soft flare extinction & Crisp Text Reveals
+      if (blastFlare) {
+        heroTl.to(blastFlare, {
+          opacity: 0,
+          scale: 1.2,
+          duration: 0.35,
+          ease: 'power2.out'
+        }, '-=0.35');
+      }
 
-      // Phase 4: Card Collapse (Snappy Return with High Momentum)
-      heroTl.to('.hero-card', {
-        x: 0,
-        y: 0,
-        z: 0,
-        rotateX: 0,
-        rotateY: 0,
-        rotateZ: 0,
-        scale: 0.95,
-        duration: 0.35,
-        stagger: 0.01,
-        ease: 'expo.in'
-      })
-      .to('.hero-spark', {
-        x: 0,
-        y: 0,
-        scale: 0,
-        opacity: 0,
-        duration: 0.25,
-        ease: 'power3.in'
-      }, '<')
-      .to(blastFlare, {
-        scale: 0.25,
-        opacity: 0.85,
-        duration: 0.25,
-        ease: 'power3.in'
-      }, '<');
-
-      // Phase 5 & 6: Fast Assemble (Settle into Composition)
-      heroTl.to(blastFlare, {
-        scale: 1.7,
-        opacity: 0.28,
-        duration: 0.5,
-        ease: 'power2.out'
-      })
-      .to('#cardBrand', {
-        x: 0,
-        y: 10 * finalYMult,
-        z: 45,
-        rotateX: 4,
-        rotateY: -3,
-        rotateZ: 2,
-        scale: 1,
-        opacity: 1,
-        filter: 'brightness(1)',
-        duration: 0.55,
-        ease: 'power3.out'
-      }, '<')
-      .to('#cardBuild', {
-        x: -140 * finalXMult,
-        y: -95 * finalYMult,
-        z: 22,
-        rotateX: 6,
-        rotateY: 8,
-        rotateZ: -10,
-        scale: 0.91,
-        opacity: 1,
-        filter: 'brightness(0.96)',
-        duration: 0.55,
-        ease: 'power3.out'
-      }, '<0.02')
-      .to('#cardInnovate', {
-        x: -130 * finalXMult,
-        y: 105 * finalYMult,
-        z: 16,
-        rotateX: -6,
-        rotateY: 6,
-        rotateZ: 8,
-        scale: 0.88,
-        opacity: 1,
-        filter: 'brightness(0.92)',
-        duration: 0.55,
-        ease: 'power3.out'
-      }, '<0.02')
-      .to('#cardGrowth', {
-        x: 145 * finalXMult,
-        y: -85 * finalYMult,
-        z: 32,
-        rotateX: 8,
-        rotateY: -10,
-        rotateZ: 12,
-        scale: 0.91,
-        opacity: 1,
-        filter: 'brightness(0.96)',
-        duration: 0.55,
-        ease: 'power3.out'
-      }, '<0.02')
-      .to('#cardVisual', {
-        x: 135 * finalXMult,
-        y: 110 * finalYMult,
-        z: 24,
-        rotateX: -8,
-        rotateY: -8,
-        rotateZ: -8,
-        scale: 0.93,
-        opacity: 1,
-        filter: 'brightness(0.98)',
-        duration: 0.55,
-        ease: 'power3.out'
-      }, '<0.02');
-
-      // Sparks settle into ambient positions
-      heroTl.to('.spark-1', { x: -210 * finalXMult, y: -160 * finalYMult, scale: 0.9, opacity: 0.65, duration: 0.45 }, '<')
-      .to('.spark-2', { x: 215 * finalXMult, y: -150 * finalYMult, scale: 0.85, opacity: 0.6, duration: 0.45 }, '<')
-      .to('.spark-3', { x: -200 * finalXMult, y: 160 * finalYMult, scale: 0.8, opacity: 0.55, duration: 0.45 }, '<')
-      .to('.spark-4', { x: 210 * finalXMult, y: 170 * finalYMult, scale: 0.85, opacity: 0.6, duration: 0.45 }, '<');
-
-      // Text Column Reveals (Fast, Crisp Editorial)
       heroTl.to('.hero-badge-pill', {
         opacity: 1,
         y: 0,
-        duration: 0.4,
+        duration: 0.35,
         ease: 'power2.out'
-      }, '-=0.45')
+      }, '-=0.35')
       .to('.hero-title-line', {
         opacity: 1,
         y: 0,
-        duration: 0.45,
-        stagger: 0.08,
+        duration: 0.4,
+        stagger: 0.06,
         ease: 'power3.out'
-      }, '<0.05')
+      }, '<0.04')
       .to('.hero-cinematic-desc', {
         opacity: 1,
         y: 0,
-        duration: 0.4,
+        duration: 0.35,
         ease: 'power2.out'
-      }, '<0.08')
+      }, '<0.06')
       .to('.hero-actions-group', {
         opacity: 1,
         y: 0,
-        duration: 0.4,
+        duration: 0.35,
         ease: 'power2.out'
-      }, '<0.08');
+      }, '<0.06');
     }
 
     function setupParallaxAndHover() {
       const arena = document.getElementById('heroCardsArena');
       if (!arena) return;
 
-      // 3D Mouse Parallax
+      // Skip mouse listeners on touch devices / small viewports to save CPU/battery
+      const isTouch = ('ontouchstart' in window) || navigator.maxTouchPoints > 0 || window.innerWidth < 1024;
+      if (isTouch) return;
+
+      let ticking = false;
+      let targetX = 0;
+      let targetY = 0;
+
       const handleMouseMove = (e) => {
         const rect = arena.getBoundingClientRect();
-        const x = (e.clientX - rect.left) / rect.width - 0.5;
-        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        targetX = ((e.clientX - rect.left) / rect.width - 0.5) * 14;
+        targetY = -((e.clientY - rect.top) / rect.height - 0.5) * 14;
 
-        gsap.to(deck, {
-          rotateY: x * 15,
-          rotateX: -y * 15,
-          duration: 0.7,
-          ease: 'power1.out',
-          overwrite: 'auto'
-        });
+        if (!ticking) {
+          window.requestAnimationFrame(() => {
+            gsap.to(deck, {
+              rotateY: targetX,
+              rotateX: targetY,
+              duration: 0.55,
+              ease: 'power1.out',
+              overwrite: 'auto'
+            });
+            ticking = false;
+          });
+          ticking = true;
+        }
       };
 
       const handleMouseLeave = () => {
         gsap.to(deck, {
           rotateY: 0,
           rotateX: 0,
-          duration: 1.0,
+          duration: 0.7,
           ease: 'power2.out',
           overwrite: 'auto'
         });
       };
 
-      arena.addEventListener('mousemove', handleMouseMove);
-      arena.addEventListener('mouseleave', handleMouseLeave);
+      arena.addEventListener('mousemove', handleMouseMove, { passive: true });
+      arena.addEventListener('mouseleave', handleMouseLeave, { passive: true });
 
-      // Card hover interaction: brings card forward with z elevation
+      // Subtle desktop card hover elevation
       const cards = deck.querySelectorAll('.hero-card');
       cards.forEach(card => {
         card.addEventListener('mouseenter', () => {
           gsap.to(card, {
-            z: '+=35',
-            scale: '+=0.04',
-            duration: 0.35,
+            z: '+=20',
+            scale: '+=0.03',
+            duration: 0.25,
             ease: 'power2.out',
             overwrite: 'auto'
           });
         });
         card.addEventListener('mouseleave', () => {
           gsap.to(card, {
-            z: '-=35',
-            scale: '-=0.04',
-            duration: 0.45,
+            z: '-=20',
+            scale: '-=0.03',
+            duration: 0.3,
             ease: 'power2.out',
             overwrite: 'auto'
           });
