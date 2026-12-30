@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
@@ -18,7 +18,7 @@
 
   <!-- Social Media Meta Tags (Open Graph / WhatsApp / Facebook / LinkedIn) -->
   <meta property="og:site_name" content="Hatech Labs">
-  <meta property="og:title" content="Capabilities & Services | Hatech Labs">
+  <meta property="og:title" content="Capabilities &amp; Services | Hatech Labs">
   <meta property="og:description" content="High-performance digital products, full-stack enterprise systems, AI integration, and cloud architectures.">
   <meta property="og:url" content="https://hatechlabs.me/services.html">
   <meta property="og:type" content="website">
@@ -34,11 +34,14 @@
   <!-- Twitter Card Tags -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@hatechlabs">
-  <meta name="twitter:title" content="Capabilities & Services | Hatech Labs">
+  <meta name="twitter:title" content="Capabilities &amp; Services | Hatech Labs">
   <meta name="twitter:description" content="High-performance digital products, full-stack enterprise systems, AI integration, and cloud architectures.">
   <meta name="twitter:image" content="https://hatechlabs.me/images/og-preview.jpg">
   <meta name="twitter:image:alt" content="Hatech Labs - From code to strategy, we've got you.">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 
   <!-- Structured Data (JSON-LD) -->
@@ -59,451 +62,279 @@
   </script>
 </head>
 
-<body>
+<body class="alt">
   <script>
     if (sessionStorage.getItem('hatechlabs_loaded')) {
       document.documentElement.classList.add('already-loaded');
     }
   </script>
+  <div class="intro" aria-hidden="true"><b>HA</b> Tech Labs</div>
+  <i class="cursor" aria-hidden="true"></i>
 
-  <!-- Full Screen Initial Site Loader -->
-  <div id="site-loader" class="site-loader-overlay">
-    <div class="loader-door loader-door-left"></div>
-    <div class="loader-door loader-door-right"></div>
-  </div>
-
-  <!-- Custom Cursor Elements -->
-  <div class="custom-cursor" id="custom-cursor"></div>
-  <div class="cursor-follower" id="cursor-follower"></div>
-
-  <!-- Redesigned Sticky Header Navigation -->
-    <!-- Redesigned Sticky Header Navigation -->
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="index.html" class="logo" aria-label="Hatech Labs Home">
-        <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo" class="navbar-favicon">
-      </a>
-      <nav class="header-nav" aria-label="Main Navigation">
-        <a href="index.html" class="link-btn ">Home</a>
-        <a href="services.html" class="link-btn active">Services</a>
-        <a href="cases.html" class="link-btn ">Cases</a>
-        <a href="about.html" class="link-btn ">About</a>
-        <a href="contact.html" class="link-btn ">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <a href="contact.html" class="nav-contact-pill" aria-label="Let's Connect">
-          <span class="contact-pill-dot"></span>
-          <span>Let's connect</span>
-        </a>
-      </div>
-    </div>
+  <header class="nav">
+    <a class="logo" href="index.html" aria-label="Hatech Labs Home">
+      <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo">
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="cases.html">Cases</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </header>
 
-  <!-- Floating Sticky Left Social Sidebar (Fully Animated) -->
-  <aside class="sticky-left-social" aria-label="Social Media Links">
-    <a href="https://www.linkedin.com/company/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn linkedin" aria-label="LinkedIn">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.67 1.67 0 1 0 0-3.34 1.67 1.67 0 0 0 0 3.34m1.39 9.74v-8.37H5.07v8.37h2.78z"/>
-      </svg>
-      <span class="social-tooltip">LinkedIn</span>
-    </a>
-    <a href="https://www.facebook.com/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn facebook" aria-label="Facebook">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12z"/>
-      </svg>
-      <span class="social-tooltip">Facebook</span>
-    </a>
-    <a href="https://x.com/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn twitter" aria-label="X / Twitter">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-      </svg>
-      <span class="social-tooltip">X / Twitter</span>
-    </a>
-    <a href="https://www.instagram.com/hatechlabs.me/" target="_blank" rel="noopener noreferrer" class="social-stick-btn instagram" aria-label="Instagram">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
-      </svg>
-      <span class="social-tooltip">Instagram</span>
-    </a>
-    <a href="mailto:info@hatechlabs.me" class="social-stick-btn email" aria-label="Email Us">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
-        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-      </svg>
-      <span class="social-tooltip">Email Us</span>
-    </a>
-  </aside>
-
-  <!-- Bottom Floating Navigation Bar -->
-  <div class="bottom-nav-container">
-    <nav class="bottom-nav">
-      <a href="index.html" class="bottom-nav-item">
-        <span class="active-dot"></span>
-        <span>Home</span>
-      </a>
-      <a href="services.html" class="bottom-nav-item active">
-        <span class="active-dot"></span>
-        <span>Services</span>
-      </a>
-      <a href="cases.html" class="bottom-nav-item">
-        <span class="active-dot"></span>
-        <span>Cases</span>
-      </a>
-      <a href="about.html" class="bottom-nav-item">
-        <span class="active-dot"></span>
-        <span>About</span>
-      </a>
-      <a href="contact.html" class="bottom-nav-item">
-        <span class="active-dot"></span>
-        <span>Contact</span>
-      </a>
-    </nav>
-  </div>
-
   <main>
-
-    <!-- Services Hero Section -->
-    <section class="services-hero subpage-hero">
-      <div class="hero-stage-bg" aria-hidden="true">
-        <div class="hero-radial-glow"></div>
-        <div class="hero-grid-lines"></div>
-        <div class="hero-crosshair ch-tl">+</div>
-        <div class="hero-crosshair ch-tr">+</div>
+    <section class="top">
+      <h1 data-split>Django, .NET, ERPs &amp; Custom Solutions.</h1>
+      <p class="lead">We engineer high-performance Django web apps, enterprise .NET systems, custom ERPs, CRMs, and bespoke software solutions for scalable business operations.</p>
+      <div class="anchor-pills">
+        <a href="#engineering">Django &amp; .NET</a>
+        <a href="#cloud">ERP &amp; CRM Systems</a>
+        <a href="#tech-stack">Core Tech Stack</a>
       </div>
-      <div class="container">
-        <div class="hero-badge-pill">
-          <span>Services</span>
+      <div class="panel">
+        <canvas data-shape="box" aria-hidden="true"></canvas>
+        <span>Move your cursor or finger, then scroll</span>
+      </div>
+    </section>
+
+    <section class="say">
+      <p data-words>Pick one service or combine several. We plan them as one connected system, so your website, software, and data work together.</p>
+    </section>
+
+    <section id="capabilities">
+      <article class="row" id="engineering">
+        <h2>Django &amp; .NET Web Applications</h2>
+        <div>
+          <p>From high-concurrency Python/Django web backends to robust enterprise C#/.NET Core microservices, we build scalable web applications designed for security, fast database queries, and clean architecture.</p>
+          <ul>
+            <li>Django &amp; REST Framework</li>
+            <li>ASP.NET Core (.NET 8 / 9)</li>
+            <li>PostgreSQL &amp; MS SQL Tuning</li>
+          </ul>
         </div>
-        <h1 class="hero-title">Django, .NET, ERPs &amp;<br><span class="text-muted">Custom Solutions</span></h1>
-        <p class="hero-desc">
-          WE ENGINEER HIGH-PERFORMANCE DJANGO WEB APPS, ENTERPRISE .NET SYSTEMS, CUSTOM ERPS, CRMS, AND BESPOKE SOFTWARE
-          SOLUTIONS FOR SCALABLE BUSINESS OPERATIONS.
-        </p>
-        <div class="subpage-hero-pills">
-          <a href="#engineering" class="subpage-anchor-pill">Django &amp; .NET</a>
-          <a href="#cloud" class="subpage-anchor-pill">ERP &amp; CRM Systems</a>
-          <a href="#tech-stack" class="subpage-anchor-pill">Core Tech Stack</a>
+      </article>
+
+      <article class="row" id="cloud">
+        <h2>Custom ERP &amp; CRM Systems</h2>
+        <div>
+          <p>We architect custom ERP and CRM solutions tailored specifically to your company's operational workflows, inventory control, and sales funnels.</p>
+          <ul>
+            <li>Inventory &amp; Supply Chain</li>
+            <li>CRM &amp; Client Portals</li>
+            <li>RBAC &amp; Enterprise Security</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row">
+        <h2>Custom Software Solutions</h2>
+        <div>
+          <p>Tailor-made software and web portals built directly around your business logic when off-the-shelf tools fall short.</p>
+          <ul>
+            <li>Discovery &amp; Architecture</li>
+            <li>RESTful APIs</li>
+            <li>System Integrations</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row">
+        <h2>Mobile Applications</h2>
+        <div>
+          <p>Native-grade cross-platform mobile apps with smooth transitions, offline capabilities, and fast startup times.</p>
+          <ul>
+            <li>Flutter</li>
+            <li>React Native</li>
+            <li>Swift / Kotlin</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row">
+        <h2>UI/UX System Design</h2>
+        <div>
+          <p>Design systems built for developer handoff, turning complex workflows into intuitive interfaces that convert.</p>
+          <ul>
+            <li>Figma Architecture</li>
+            <li>Interactive Prototyping</li>
+            <li>Design Tokens</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row" id="tech-stack">
+        <h2>Core Technology Stack</h2>
+        <div>
+          <p>Proven, maintainable tools chosen for long-term scalability, cloud resilience, and clean handoff.</p>
+          <ul>
+            <li>Django (Python)</li>
+            <li>.NET / C#</li>
+            <li>React / Next.js</li>
+            <li>PostgreSQL / MS SQL</li>
+            <li>Azure &amp; AWS</li>
+            <li>Custom ERP &amp; CRM</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="stats-band">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-num" data-count="6">0</div>
+          <div class="stat-label">Core Service Capabilities</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-count="6">0</div>
+          <div class="stat-label">Core Tech Stack Pillars</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-count="30" data-suffix=" Days">0 Days</div>
+          <div class="stat-label">Post-Launch Bug-Fix Support</div>
         </div>
       </div>
     </section>
 
-    <!-- Services Deep Dives -->
-    <section class="service-detail-section" id="engineering">
-      <div class="container">
-        <div class="service-detail-grid">
-          <div class="service-detail-left">
-            <div class="service-num-badge">01</div>
-            <h2 class="about-title" style="margin-bottom: 20px;">Django &amp; .NET Web Applications</h2>
-            <p class="about-desc" style="font-size: 16px;">
-              From high-concurrency Python/Django web backends to robust enterprise C#/.NET Core microservices, we build
-              scalable web applications designed for security, fast database queries, and clean architecture.
-            </p>
-            <ul class="service-detail-bullets">
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg> <span>Django &amp; Django REST framework backend engineering</span></li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg> <span>ASP.NET Core (.NET 8 / 9) enterprise web solutions</span></li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg> <span>PostgreSQL &amp; MS SQL Server database architecture &amp; tuning</span></li>
-            </ul>
-          </div>
-          <div class="service-detail-right">
-            <div class="service-visual-card">
-              <div class="service-visual-hud">
-                <div class="hud-dots"><span></span><span></span><span></span></div>
-                <span>Backend Architecture</span>
-              </div>
-              <div class="service-visual-body">
-                <svg viewBox="0 0 200 200">
-                  <rect x="25" y="25" width="150" height="150" rx="14" />
-                  <line x1="25" y1="65" x2="175" y2="65" />
-                  <circle cx="48" cy="45" r="5" fill="#ffffff" />
-                  <circle cx="66" cy="45" r="5" fill="rgba(255,255,255,0.4)" />
-                  <circle cx="84" cy="45" r="5" fill="rgba(255,255,255,0.2)" />
-                  <path d="M55 105 H145 M55 128 H115 M55 148 H95" stroke-linecap="round" />
-                </svg>
-              </div>
-              <div class="service-visual-footer">
-                <span>DJANGO · ASP.NET CORE</span>
-                <span>LATENCY &lt; 40MS</span>
-              </div>
-            </div>
-          </div>
-        </div>
+    <section id="engagement">
+      <h2 data-split>How we engage.</h2>
+      <p class="section-intro">Choose a delivery model matched to your roadmap, internal team capacity, and release urgency.</p>
+      <div class="info-grid">
+        <article class="info-card">
+          <span class="card-num">01 · Fixed Scope</span>
+          <h3>Milestone Delivery</h3>
+          <p>Best for well-defined websites, custom portals, MVPs, or ERP modules with clear deliverables and fixed budgets.</p>
+          <ul>
+            <li>Written architecture &amp; SOW</li>
+            <li>Staged demo checkpoints</li>
+            <li>Full source code handoff</li>
+          </ul>
+        </article>
+        <article class="info-card emerald-card">
+          <span class="card-num">02 · Most Popular</span>
+          <h3>Dedicated Engineering Pod</h3>
+          <p>A flexible monthly pod of senior Django/.NET engineers, frontend specialists, DevOps, and QA aligned to your sprints.</p>
+          <ul>
+            <li>Direct Slack &amp; GitHub integration</li>
+            <li>Weekly sprint reviews</li>
+            <li>Scale team size up or down</li>
+          </ul>
+        </article>
+        <article class="info-card">
+          <span class="card-num">03 · Advisory</span>
+          <h3>Audits &amp; Support Retainer</h3>
+          <p>Deep codebase reviews, cloud cost reduction, security hardening, and continuous post-launch improvements.</p>
+          <ul>
+            <li>Performance bottleneck report</li>
+            <li>Database &amp; query tuning</li>
+            <li>Priority bug &amp; uptime SLA</li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <section class="service-detail-section alt-bg" id="cloud">
-      <div class="container">
-        <div class="service-detail-grid reverse">
-          <div class="service-detail-left">
-            <div class="service-num-badge">02</div>
-            <h2 class="about-title" style="margin-bottom: 20px;">Custom ERP &amp; CRM Systems</h2>
-            <p class="about-desc" style="font-size: 16px;">
-              We architect custom Enterprise Resource Planning (ERP) and Customer Relationship Management (CRM)
-              solutions tailored specifically to your company's operational workflows, inventory control, and sales
-              funnels.
-            </p>
-            <ul class="service-detail-bullets">
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg> <span>Tailored ERP modules (Inventory, Supply Chain, Accounting)</span></li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg> <span>Custom CRM dashboards, lead tracking &amp; automated client portals</span></li>
-              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg> <span>Role-based access control (RBAC) &amp; enterprise security</span></li>
-            </ul>
-          </div>
-          <div class="service-detail-right">
-            <div class="service-visual-card">
-              <div class="service-visual-hud">
-                <div class="hud-dots"><span></span><span></span><span></span></div>
-                <span>Enterprise Operations</span>
-              </div>
-              <div class="service-visual-body">
-                <svg viewBox="0 0 200 200">
-                  <path d="M45 140 A 40 40 0 0 1 65 60 A 50 50 0 0 1 148 70 A 40 40 0 0 1 148 140 Z" />
-                  <path d="M85 105 L105 85 L125 105 M105 85 V125" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </div>
-              <div class="service-visual-footer">
-                <span>RBAC · REALTIME SYNC</span>
-                <span>99.9% UPTIME</span>
-              </div>
-            </div>
-          </div>
-        </div>
+    <section class="dark-band">
+      <h2 data-split>Quality &amp; security built in.</h2>
+      <p class="section-intro">Every build ships with production hygiene from day one — not patched after launch.</p>
+      <div class="info-grid cols-2">
+        <article class="info-card dark-card">
+          <span class="card-num">Security</span>
+          <h3>Enterprise-grade access &amp; protection</h3>
+          <p>Mutual NDAs before discovery, role-based access control (RBAC), TLS/SSL in transit, encrypted backups, and strict repository permissions.</p>
+        </article>
+        <article class="info-card dark-card">
+          <span class="card-num">Performance</span>
+          <h3>Clean code that stays fast at scale</h3>
+          <p>Indexed PostgreSQL and MS SQL schemas, decoupled REST APIs, caching layers, and CI/CD pipelines built for zero-downtime releases.</p>
+        </article>
       </div>
     </section>
 
-    <!-- Technology Stack Section -->
-    <section class="tech-stack-section" id="tech-stack">
-      <div class="container">
-        <div style="text-align: center;">
-          <div class="section-eyebrow">Technology</div>
-          <h2 style="font-size: clamp(30px, 3.6vw, 48px); font-weight: 800; letter-spacing: -0.03em; color: #ffffff;">Our
-            Core Technology Stack</h2>
-        </div>
-        <div class="tech-grid">
-          <div class="tech-card">
-            <div class="tech-icon">Django</div>
-            <p>Python &amp; REST Framework</p>
-            <span class="tech-tag-micro">Backend</span>
-          </div>
-          <div class="tech-card">
-            <div class="tech-icon">.NET</div>
-            <p>ASP.NET Core &amp; C#</p>
-            <span class="tech-tag-micro">Enterprise</span>
-          </div>
-          <div class="tech-card">
-            <div class="tech-icon">ERP &amp; CRM</div>
-            <p>Custom Business Engines</p>
-            <span class="tech-tag-micro">Operations</span>
-          </div>
-          <div class="tech-card">
-            <div class="tech-icon">PostgreSQL</div>
-            <p>MS SQL &amp; Relational DBs</p>
-            <span class="tech-tag-micro">Data Layer</span>
-          </div>
-          <div class="tech-card">
-            <div class="tech-icon">React / Next.js</div>
-            <p>Modern Web Interfaces</p>
-            <span class="tech-tag-micro">Frontend</span>
-          </div>
-          <div class="tech-card">
-            <div class="tech-icon">Azure &amp; AWS</div>
-            <p>Cloud Infrastructure</p>
-            <span class="tech-tag-micro">Cloud &amp; DevOps</span>
-          </div>
-        </div>
-      </div>
+    <section class="faq">
+      <h2 data-split>Good questions.</h2>
+      <details>
+        <summary>Where do we start?</summary>
+        <p>With a focused conversation about the business problem you want solved and the systems you already run.</p>
+      </details>
+      <details>
+        <summary>Can you work with our current system?</summary>
+        <p>Yes. We audit your existing codebase, APIs, and database schema first to recommend the safest path forward.</p>
+      </details>
+      <details>
+        <summary>How long does a custom ERP or web app take?</summary>
+        <p>Focused web apps and portals typically launch in 6–10 weeks, while multi-module ERP and CRM platforms ship in phased releases so your team sees value early.</p>
+      </details>
+      <details>
+        <summary>Do we own the full source code?</summary>
+        <p>Yes. Upon final settlement, 100% of custom source code, database migrations, and design assets belong exclusively to your organization.</p>
+      </details>
+      <details>
+        <summary>Do you support systems after launch?</summary>
+        <p>Yes, long-term support, monitoring, and dedicated developer pods are part of how we partner with clients.</p>
+      </details>
     </section>
 
-      <!-- Contact Form Section (Above Sticky Footer) -->
-    <section class="contact-cta-section" id="contact">
-      <div class="container">
-      <div class="footer-top-grid">
-        <div class="footer-left">
-          <div class="footer-eyebrow"><span class="pulse-dot"></span> Get In Touch</div>
-          <h2 class="footer-heading">
-            Let's Launch<br>Your Journey
-          </h2>
-          <div class="curve-svg-container">
-            <svg class="curve-svg" viewBox="0 0 500 120" preserveAspectRatio="none">
-              <path id="footer-arrow-path" d="M10 80 C 150 10, 350 110, 480 30" />
-              <path d="M465 20 L480 30 L460 45" stroke="var(--accent-lavender)" stroke-width="3" fill="none" />
-            </svg>
-          </div>
-          <div class="footer-contact-info">
-            <p>We provide complimentary technical advice. Get customized consultations on Django & .NET web
-              applications, ERPs, CRMs, or system scaling needs.</p>
-            <div class="footer-contact-details">
-              <a href="mailto:info@hatechlabs.me" class="contact-detail-card">
-                <div class="contact-detail-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                    <polyline points="22,6 12,13 2,6" />
-                  </svg>
-                </div>
-                <span class="contact-detail-text">info@hatechlabs.me</span>
-              </a>
-              <a href="tel:+923001234567" class="contact-detail-card">
-                <div class="contact-detail-icon">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path
-                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                  </svg>
-                </div>
-                <span class="contact-detail-text">+92 300 1234567</span>
-              </a>
-            </div>
-          </div>
-        </div>
-        <div class="footer-right">
-          <div class="contact-form-container">
-            <form id="contact-form" action="https://formspree.io/f/mzepbqzv" method="POST">
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="name" class="form-label">Full Name</label>
-                  <input type="text" id="name" name="name" class="form-input" placeholder="e.g. John Doe" required>
-                </div>
-                <div class="form-group">
-                  <label for="email" class="form-label">Work Email</label>
-                  <input type="email" id="email" name="email" class="form-input" placeholder="john@company.com"
-                    required>
-                </div>
-              </div>
-
-              <div class="form-row">
-                <div class="form-group">
-                  <label for="phone" class="form-label">Phone / WhatsApp</label>
-                  <input type="tel" id="phone" name="phone" class="form-input" placeholder="+92 300 1234567">
-                </div>
-                <div class="form-group">
-                  <label for="service" class="form-label">How can we help?</label>
-                  <select id="service" name="service" class="form-input form-select" required>
-                    <option value="" disabled selected>Select service needed...</option>
-                    <option value="Django & .NET Web Apps">Django &amp; .NET Web Applications</option>
-                    <option value="Custom ERP & CRM Systems">Custom ERP &amp; CRM Systems</option>
-                    <option value="Custom Software Solutions">Custom Software Solutions</option>
-                    <option value="Cloud & Mobile Systems">Cloud &amp; Mobile Applications</option>
-                    <option value="Dedicated Developer Pods">Dedicated Developer Pods</option>
-                    <option value="General Consulting">General Consulting</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label class="form-label">Estimated Budget Range</label>
-                <div class="budget-options">
-                  <label class="budget-pill">
-                    <input type="radio" name="budget" value="< $5,000" checked>
-                    <span>&lt; $5k</span>
-                  </label>
-                  <label class="budget-pill">
-                    <input type="radio" name="budget" value="$5,000 - $15,000">
-                    <span>$5k - $15k</span>
-                  </label>
-                  <label class="budget-pill">
-                    <input type="radio" name="budget" value="$15,000 - $50,000">
-                    <span>$15k - $50k</span>
-                  </label>
-                  <label class="budget-pill">
-                    <input type="radio" name="budget" value="$50,000+">
-                    <span>$50k+</span>
-                  </label>
-                </div>
-              </div>
-
-              <div class="form-group">
-                <label for="message" class="form-label">Project Details</label>
-                <textarea id="message" name="message" class="form-input"
-                  placeholder="Tell us about your project goals, technical requirements, or timeline..."
-                  required></textarea>
-              </div>
-
-              <button type="submit" class="solid-btn form-submit-btn">Send
-                Inquiry</button>
-            </form>
-          </div>
-        </div>
-      </div>
-      </div>
-    </section>
-
+    <a class="next" href="cases.html">
+      <span>Keep scrolling, then tap for</span>
+      <b>Cases</b>
+      <i></i>
+    </a>
   </main>
 
-  <!-- Footer & Contact Form Wrap -->
-  <div class="footer-wrap">
-    <div class="container">
-      <footer class="footer-bottom">
-        <div class="footer-bottom-col">
-          <a href="index.html" class="logo footer-logo" style="color: var(--text-light);">
-            <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo">
-            <span class="typing-text" data-text="hatechlabs">hatechlabs</span><span class="typing-cursor"></span>
-          </a>
-          <p class="footer-tagline">From code to strategy, we've got you.</p>
-          <p style="margin-top: 8px; font-size: 13px; color: var(--text-light-secondary); line-height: 1.5;">Next-gen
-            digital system architectures engineered for rapid scaling.</p>
-        </div>
-        <div class="footer-bottom-col">
-          <h4>Pages</h4>
-          <ul class="footer-bottom-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="cases.html">Cases</a></li>
-            <li><a href="about.html">About</a></li>
-          </ul>
-        </div>
-        <div class="footer-bottom-col">
-          <h4>Capabilities</h4>
-          <ul class="footer-bottom-links">
-            <li><a href="services.html#engineering">Product Engineering</a></li>
-            <li><a href="services.html#cloud">Cloud & DevOps</a></li>
-            <li><a href="services.html#ai">AI Integration</a></li>
-            <li><a href="services.html#uiux">UI/UX Systems</a></li>
-          </ul>
-        </div>
-        <div class="footer-bottom-col">
-          <h4>Socials</h4>
-          <ul class="footer-bottom-links">
-            <li><a href="https://www.linkedin.com/company/hatechlabs" target="_blank">LinkedIn</a></li>
-            <li><a href="https://www.facebook.com/hatechlabs" target="_blank">Facebook</a></li>
-            <li><a href="https://x.com/hatechlabs" target="_blank">X / Twitter</a></li>
-            <li><a href="https://www.instagram.com/hatechlabs.me/" target="_blank">Instagram</a></li>
-          </ul>
-        </div>
-      </footer>
-
-      <div class="footer-end">
-        <p>&copy; 2026 Hatech Labs. All rights reserved.</p>
-        <div class="footer-legal-links">
-          <a href="privacy-policy.html">Privacy Policy</a>
-          <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
-        </div>
-        <button class="scroll-top-btn" id="scroll-top-btn">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 19V5M5 12L12 5L19 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
-              stroke-linejoin="round" />
-          </svg>
-        </button>
+  <footer class="site">
+    <div class="cols">
+      <div>
+        <a class="logo" href="index.html">
+          <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo">
+        </a>
+        <p>From code to strategy, we've got you. Next-gen digital system architectures engineered from Lahore, Pakistan.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="cases.html">Cases</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+      </div>
+      <div>
+        <h4>Capabilities</h4>
+        <a href="services.html#engineering">Django &amp; .NET Apps</a>
+        <a href="services.html#cloud">Custom ERP &amp; CRM</a>
+        <a href="services.html#engineering">Custom Solutions</a>
+        <a href="services.html#tech-stack">Cloud Infrastructure</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="mailto:info@hatechlabs.me">info@hatechlabs.me</a>
+        <a href="https://www.linkedin.com/company/hatechlabs" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.facebook.com/hatechlabs" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://x.com/hatechlabs" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="https://www.instagram.com/hatechlabs.me/" target="_blank" rel="noopener noreferrer">Instagram</a>
       </div>
     </div>
-  </div>
+    <div class="mark" aria-hidden="true">HA Tech Labs</div>
+    <div class="base-row">
+      <span>&copy; 2026 Hatech Labs. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+      </div>
+      <button class="up">Back to top</button>
+    </div>
+  </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="js/main.js"></script>
-  <script src="js/animations.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/shapes.js"></script>
+  <script src="js/micro.js"></script>
 </body>
 
 </html>

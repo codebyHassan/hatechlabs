@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
@@ -18,7 +18,7 @@
 
   <!-- Social Media Meta Tags (Open Graph / WhatsApp / Facebook / LinkedIn) -->
   <meta property="og:site_name" content="Hatech Labs">
-  <meta property="og:title" content="Terms & Conditions | Hatech Labs">
+  <meta property="og:title" content="Terms &amp; Conditions | Hatech Labs">
   <meta property="og:description" content="Terms of service and engagement guidelines for Hatech Labs clients and visitors.">
   <meta property="og:url" content="https://hatechlabs.me/terms-and-conditions.html">
   <meta property="og:type" content="website">
@@ -34,11 +34,14 @@
   <!-- Twitter Card Tags -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@hatechlabs">
-  <meta name="twitter:title" content="Terms & Conditions | Hatech Labs">
+  <meta name="twitter:title" content="Terms &amp; Conditions | Hatech Labs">
   <meta name="twitter:description" content="Terms of service and engagement guidelines for Hatech Labs clients and visitors.">
   <meta name="twitter:image" content="https://hatechlabs.me/images/og-preview.jpg">
   <meta name="twitter:image:alt" content="Hatech Labs - From code to strategy, we've got you.">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 
   <!-- Structured Data (JSON-LD) -->
@@ -47,13 +50,13 @@
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Terms and Conditions",
-    "url": "http://hatechlabs.me/terms-and-conditions.html",
+    "url": "https://hatechlabs.me/terms-and-conditions.html",
     "description": "Master Terms and Conditions governing software engineering services provided by Hatechlabs.",
     "publisher": {
       "@type": "SoftwareHouse",
       "name": "Hatechlabs",
-      "url": "http://hatechlabs.me/",
-      "logo": "http://hatechlabs.me/images/team-1.svg"
+      "url": "https://hatechlabs.me/",
+      "logo": "https://hatechlabs.me/images/blackandwhitelogo.png"
     },
     "breadcrumb": {
       "@type": "BreadcrumbList",
@@ -61,137 +64,54 @@
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "http://hatechlabs.me/"
+        "item": "https://hatechlabs.me/"
       },{
         "@type": "ListItem",
         "position": 2,
         "name": "Terms & Conditions",
-        "item": "http://hatechlabs.me/terms-and-conditions.html"
+        "item": "https://hatechlabs.me/terms-and-conditions.html"
       }]
     }
   }
   </script>
 </head>
 
-<body>
+<body class="alt">
   <script>
     if (sessionStorage.getItem('hatechlabs_loaded')) {
       document.documentElement.classList.add('already-loaded');
     }
   </script>
+  <i class="cursor" aria-hidden="true"></i>
 
-  <!-- Full Screen Initial Site Loader -->
-  <div id="site-loader" class="site-loader-overlay">
-    <div class="loader-door loader-door-left"></div>
-    <div class="loader-door loader-door-right"></div>
-  </div>
-
-  <!-- Custom Cursor Elements -->
-  <div class="custom-cursor" id="custom-cursor"></div>
-  <div class="cursor-follower" id="cursor-follower"></div>
-
-  <!-- Redesigned Sticky Header Navigation -->
-    <!-- Redesigned Sticky Header Navigation -->
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="index.html" class="logo" aria-label="Hatech Labs Home">
-        <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo" class="navbar-favicon">
-      </a>
-      <nav class="header-nav" aria-label="Main Navigation">
-        <a href="index.html" class="link-btn ">Home</a>
-        <a href="services.html" class="link-btn ">Services</a>
-        <a href="cases.html" class="link-btn ">Cases</a>
-        <a href="about.html" class="link-btn ">About</a>
-        <a href="contact.html" class="link-btn ">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <a href="contact.html" class="nav-contact-pill" aria-label="Let's Connect">
-          <span class="contact-pill-dot"></span>
-          <span>Let's connect</span>
-        </a>
-      </div>
-    </div>
+  <header class="nav">
+    <a class="logo" href="index.html" aria-label="Hatech Labs Home">
+      <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo">
+    </a>
+    <button class="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="cases.html">Cases</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </header>
 
-  <!-- Floating Sticky Left Social Sidebar (Fully Animated) -->
-  <aside class="sticky-left-social" aria-label="Social Media Links">
-    <a href="https://www.linkedin.com/company/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn linkedin" aria-label="LinkedIn">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.67 1.67 0 1 0 0-3.34 1.67 1.67 0 0 0 0 3.34m1.39 9.74v-8.37H5.07v8.37h2.78z"/>
-      </svg>
-      <span class="social-tooltip">LinkedIn</span>
-    </a>
-    <a href="https://www.facebook.com/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn facebook" aria-label="Facebook">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95C18.05 21.45 22 17.19 22 12z"/>
-      </svg>
-      <span class="social-tooltip">Facebook</span>
-    </a>
-    <a href="https://x.com/hatechlabs" target="_blank" rel="noopener noreferrer" class="social-stick-btn twitter" aria-label="X / Twitter">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-      </svg>
-      <span class="social-tooltip">X / Twitter</span>
-    </a>
-    <a href="https://www.instagram.com/hatechlabs.me/" target="_blank" rel="noopener noreferrer" class="social-stick-btn instagram" aria-label="Instagram">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
-      </svg>
-      <span class="social-tooltip">Instagram</span>
-    </a>
-    <a href="mailto:info@hatechlabs.me" class="social-stick-btn email" aria-label="Email Us">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
-        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-      </svg>
-      <span class="social-tooltip">Email Us</span>
-    </a>
-  </aside>
-
-  <!-- Bottom Floating Navigation Bar -->
-  <div class="bottom-nav-container">
-    <nav class="bottom-nav">
-      <a href="index.html" class="bottom-nav-item">
-        <span class="active-dot"></span>
-        <span>Home</span>
-      </a>
-      <a href="services.html" class="bottom-nav-item">
-        <span class="active-dot"></span>
-        <span>Services</span>
-      </a>
-      <a href="cases.html" class="bottom-nav-item">
-        <span class="active-dot"></span>
-        <span>Cases</span>
-      </a>
-      <a href="about.html" class="bottom-nav-item">
-        <span class="active-dot"></span>
-        <span>About</span>
-      </a>
-      <a href="contact.html" class="bottom-nav-item">
-        <span class="active-dot"></span>
-        <span>Contact</span>
-      </a>
-    </nav>
-  </div>
-
   <main>
-    <!-- Legal Hero Section -->
-    <header class="legal-hero container">
+    <section class="legal-hero">
       <span class="legal-badge">Legal Protocol &bull; Governance</span>
-      <h1 class="legal-title">Terms &amp; Conditions</h1>
+      <h1>Terms &amp; Conditions</h1>
       <div class="legal-meta">
-        <p>Last Updated: <span>July 25, 2026</span></p>
-        <p>&bull;</p>
-        <p>Effective Date: <span>Immediate</span></p>
+        <span>Last Updated: <strong>July 25, 2026</strong></span>
+        <span>&bull;</span>
+        <span>Effective Date: <strong>Immediate</strong></span>
       </div>
-    </header>
+    </section>
 
-    <!-- Main Legal Layout -->
-    <section class="legal-container container">
-      <!-- Sidebar Table of Contents -->
-      <aside class="legal-sidebar">
+    <div class="legal-layout">
+      <aside class="legal-sidebar" aria-label="Table of contents">
         <div class="legal-nav-title">Quick Navigation</div>
         <ul class="legal-nav-list">
           <li><a href="#section-1" class="legal-nav-link active">01. Acceptance</a></li>
@@ -207,15 +127,11 @@
         </ul>
       </aside>
 
-      <!-- Legal Content Card -->
       <article class="legal-content-card">
         <div class="legal-section" id="section-1">
           <h2><span class="sec-num">01.</span> Acceptance of Terms</h2>
-          <p>By accessing or using <strong>hatechlabs.me</strong>, engaging Hatechlabs ("we," "our," "us") for custom
-            software development, or executing a Statement of Work (SOW), you ("Client," "User") agree to be legally
-            bound by these Terms and Conditions.</p>
-          <p>If you are entering into this agreement on behalf of a business entity, you warrant that you possess full
-            legal authority to bind that organization.</p>
+          <p>By accessing or using <strong>hatechlabs.me</strong>, engaging Hatechlabs ("we," "our," "us") for custom software development, or executing a Statement of Work (SOW), you ("Client," "User") agree to be legally bound by these Terms and Conditions.</p>
+          <p>If you are entering into this agreement on behalf of a business entity, you warrant that you possess full legal authority to bind that organization.</p>
         </div>
 
         <div class="legal-section" id="section-2">
@@ -227,34 +143,24 @@
             <li>AI Automation Pipelines &amp; Machine Learning Integrations</li>
             <li>Enterprise Software Solutions &amp; Technical Consulting</li>
           </ul>
-          <p>Specific project milestones, deliverables, timelines, and acceptance criteria will be formally documented
-            in individual Statements of Work (SOW) or proposal agreements.</p>
+          <p>Specific project milestones, deliverables, timelines, and acceptance criteria will be formally documented in individual Statements of Work (SOW) or proposal agreements.</p>
         </div>
 
         <div class="legal-section" id="section-3">
           <h2><span class="sec-num">03.</span> Intellectual Property Rights &amp; Ownership</h2>
           <p>We respect ownership of digital innovations:</p>
           <ul>
-            <li><strong>Client Deliverables:</strong> Upon full and final settlement of all invoiced fees, all custom
-              source code, design assets, and tailored software architectures created specifically for the Client shall
-              transfer exclusively to the Client.</li>
-            <li><strong>Pre-existing Assets &amp; Libraries:</strong> Hatechlabs retains ownership of pre-existing core
-              frameworks, boilerplate code, reusable developer utilities, and proprietary algorithms. Clients are
-              granted a perpetual, non-exclusive, royalty-free license to use such components as part of their delivered
-              product.</li>
+            <li><strong>Client Deliverables:</strong> Upon full and final settlement of all invoiced fees, all custom source code, design assets, and tailored software architectures created specifically for the Client shall transfer exclusively to the Client.</li>
+            <li><strong>Pre-existing Assets &amp; Libraries:</strong> Hatechlabs retains ownership of pre-existing core frameworks, boilerplate code, reusable developer utilities, and proprietary algorithms. Clients are granted a perpetual, non-exclusive, royalty-free license to use such components as part of their delivered product.</li>
           </ul>
-          <div class="legal-callout" style="margin-top: 20px;">
-            <p><strong>Portfolio Display Permission:</strong> Unless explicitly prohibited under a signed Mutual NDA,
-              Client permits Hatechlabs to display completed project visual summaries in our official digital portfolio
-              and case studies.</p>
+          <div class="legal-callout" style="margin-top:1.25rem">
+            <p style="margin:0"><strong>Portfolio Display Permission:</strong> Unless explicitly prohibited under a signed Mutual NDA, Client permits Hatechlabs to display completed project visual summaries in our official digital portfolio and case studies.</p>
           </div>
         </div>
 
         <div class="legal-section" id="section-4">
           <h2><span class="sec-num">04.</span> Client Obligations &amp; Feedback</h2>
-          <p>Timely project completion depends on active collaboration. The Client agrees to provide necessary brand
-            assets, API credentials, third-party licenses, and feedback within agreed timeframes. Delays in feedback
-            exceeding 10 business days may result in schedule adjustments.</p>
+          <p>Timely project completion depends on active collaboration. The Client agrees to provide necessary brand assets, API credentials, third-party licenses, and feedback within agreed timeframes. Delays in feedback exceeding 10 business days may result in schedule adjustments.</p>
         </div>
 
         <div class="legal-section" id="section-5">
@@ -269,186 +175,86 @@
 
         <div class="legal-section" id="section-6">
           <h2><span class="sec-num">06.</span> Confidentiality &amp; Non-Disclosure</h2>
-          <p>Both parties agree to treat all technical specifications, business logic, customer data, and trade secrets
-            as strictly confidential. Confidential Information shall not be disclosed to third parties without prior
-            written consent, except as required by applicable law.</p>
+          <p>Both parties agree to treat all technical specifications, business logic, customer data, and trade secrets as strictly confidential. Confidential Information shall not be disclosed to third parties without prior written consent, except as required by applicable law.</p>
         </div>
 
         <div class="legal-section" id="section-7">
           <h2><span class="sec-num">07.</span> Warranties &amp; Support Period</h2>
-          <p>Hatechlabs warrants that deliverables will operate substantially in accordance with agreed specifications.
-            Standard projects include a 30-day post-launch warranty period to resolve reproducible software bugs free of
-            charge. Continuous maintenance beyond the warranty period is available under separate agreement.</p>
+          <p>Hatechlabs warrants that deliverables will operate substantially in accordance with agreed specifications. Standard projects include a 30-day post-launch warranty period to resolve reproducible software bugs free of charge. Continuous maintenance beyond the warranty period is available under separate agreement.</p>
         </div>
 
         <div class="legal-section" id="section-8">
           <h2><span class="sec-num">08.</span> Limitation of Liability</h2>
-          <p>To the maximum extent allowed by law, Hatechlabs shall not be liable for indirect, incidental,
-            consequential, special, or punitive damages (including loss of profits, revenue, data, or business
-            interruption) arising out of or connected with the use of our services.</p>
+          <p>To the maximum extent allowed by law, Hatechlabs shall not be liable for indirect, incidental, consequential, special, or punitive damages (including loss of profits, revenue, data, or business interruption) arising out of or connected with the use of our services.</p>
         </div>
 
         <div class="legal-section" id="section-9">
           <h2><span class="sec-num">09.</span> Project Termination &amp; Suspension</h2>
-          <p>Either party may terminate an active engagement for material breach upon 14 days' written notice if such
-            breach remains uncured. Upon termination, Client shall pay for all work executed up to the date of
-            termination.</p>
+          <p>Either party may terminate an active engagement for material breach upon 14 days' written notice if such breach remains uncured. Upon termination, Client shall pay for all work executed up to the date of termination.</p>
         </div>
 
         <div class="legal-section" id="section-10">
           <h2><span class="sec-num">10.</span> Governing Law &amp; Dispute Resolution</h2>
-          <p>These Terms shall be governed by and construed in accordance with the laws of Pakistan. Any dispute arising
-            under or in connection with these Terms shall be resolved amicably through good-faith negotiation or binding
-            arbitration in Lahore, Pakistan.</p>
-
+          <p>These Terms shall be governed by and construed in accordance with the laws of Pakistan. Any dispute arising under or in connection with these Terms shall be resolved amicably through good-faith negotiation or binding arbitration in Lahore, Pakistan.</p>
           <div class="legal-contact-box">
             <h3>Hatechlabs Legal Counsel</h3>
             <p>Johar Town, Lahore, Punjab, Pakistan</p>
-            <p>Email: <a href="mailto:info@hatechlabs.me" class="link-btn">info@hatechlabs.me</a></p>
-            <p>Website: <a href="index.html" class="link-btn">hatechlabs.me</a></p>
+            <p>Email: <a href="mailto:info@hatechlabs.me">info@hatechlabs.me</a></p>
+            <p>Website: <a href="index.html">hatechlabs.me</a></p>
           </div>
         </div>
       </article>
-    </section>
-      <!-- Contact Form Section (Above Sticky Footer) -->
-    <section class="contact-cta-section" id="contact">
-      <div class="container">
-        <!-- Footer contact CTA -->
-        <div class="footer-top-grid">
-          <div class="footer-left">
-            <div class="footer-eyebrow"><span class="pulse-dot"></span> Get In Touch</div>
-            <h2 class="footer-heading">
-              Let's Launch<br>Your Journey
-            </h2>
-
-            <div class="curve-svg-container">
-              <svg class="curve-svg" viewBox="0 0 500 120" preserveAspectRatio="none">
-                <path id="footer-arrow-path" d="M10 80 C 150 10, 350 110, 480 30" />
-                <path d="M465 20 L480 30 L460 45" stroke="var(--accent-lavender)" stroke-width="3" fill="none" />
-              </svg>
-            </div>
-
-            <div class="footer-contact-info">
-              <p>We establish dedicated developer pods for Django, .NET, ERPs, CRMs, and custom software systems. Speak
-                to our lead engineers today.</p>
-              <div class="footer-contact-details">
-                <a href="mailto:info@hatechlabs.me" class="contact-detail-card">
-                  <div class="contact-detail-icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                      stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                      <polyline points="22,6 12,13 2,6" />
-                    </svg>
-                  </div>
-                  <span class="contact-detail-text">info@hatechlabs.me</span>
-                </a>
-                <a href="tel:+923001234567" class="contact-detail-card">
-                  <div class="contact-detail-icon">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                      stroke-linecap="round" stroke-linejoin="round">
-                      <path
-                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                    </svg>
-                  </div>
-                  <span class="contact-detail-text">+92 300 1234567</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="footer-right">
-            <div class="contact-form-container">
-              <form id="contact-form" action="https://formspree.io/f/mzepbqzv" method="POST">
-                <div class="form-row">
-                  <div class="form-group">
-                    <label for="name" class="form-label">Your Name</label>
-                    <input type="text" id="name" name="name" class="form-input" placeholder="Muhammad Ahmad" required>
-                  </div>
-                  <div class="form-group">
-                    <label for="email" class="form-label">Email Address</label>
-                    <input type="email" id="email" name="email" class="form-input" placeholder="ahmad@company.com"
-                      required>
-                  </div>
-                </div>
-                <div class="form-group">
-                  <label for="service" class="form-label">How can we help?</label>
-                  <select id="service" name="service" class="form-input form-select" required>
-                    <option value="" disabled selected>Select service needed...</option>
-                    <option value="Django & .NET Web Apps">Django &amp; .NET Web Applications</option>
-                    <option value="Custom ERP & CRM Systems">Custom ERP &amp; CRM Systems</option>
-                    <option value="Custom Software Solutions">Custom Software Solutions</option>
-                    <option value="Cloud & Mobile Systems">Cloud &amp; Mobile Applications</option>
-                    <option value="Dedicated Developer Pods">Dedicated Developer Pods</option>
-                    <option value="General Consulting">General Consulting</option>
-                  </select>
-                </div>
-                <div class="form-group">
-                  <label for="message" class="form-label">Project Details</label>
-                  <textarea id="message" name="message" class="form-input"
-                    placeholder="Tell us about your project requirements..." required></textarea>
-                </div>
-                <button type="submit" class="solid-btn form-submit-btn">Send
-                  Message</button>
-              </form>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    </div>
   </main>
 
-  <!-- Footer Area (same as landing pages) -->
-  <section class="footer-wrap">
-      <!-- Footer bottom links -->
-      <footer class="footer-bottom container">
-        <div class="footer-bottom-col">
-          <a href="index.html" class="logo footer-logo">
-            <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo">
-            <span class="typing-text" data-text="hatechlabs">hatechlabs</span><span class="typing-cursor"></span>
-          </a>
-          <p class="footer-tagline">From code to strategy, we've got you.</p>
-          <p class="copyright-text" style="margin-top: 15px;">&copy; 2026 Hatech Labs. All rights reserved.</p>
-        </div>
-        <div class="footer-bottom-col">
-          <h4>Capabilities</h4>
-          <ul class="footer-bottom-links">
-            <li><a href="services.html#engineering">Django &amp; .NET Apps</a></li>
-            <li><a href="services.html#cloud">Custom ERP &amp; CRM</a></li>
-            <li><a href="services.html#engineering">Custom Solutions</a></li>
-            <li><a href="services.html#cloud">Cloud Infrastructure</a></li>
-          </ul>
-        </div>
-        <div class="footer-bottom-col">
-          <h4>Socials</h4>
-          <ul class="footer-bottom-links">
-            <li><a href="https://www.linkedin.com/company/hatechlabs" target="_blank">LinkedIn</a></li>
-            <li><a href="https://www.facebook.com/hatechlabs" target="_blank">Facebook</a></li>
-            <li><a href="https://x.com/hatechlabs" target="_blank">X / Twitter</a></li>
-            <li><a href="https://www.instagram.com/hatechlabs.me/" target="_blank">Instagram</a></li>
-          </ul>
-        </div>
-      </footer>
-
-      <!-- Copyright & Top button -->
-      <div class="footer-end container">
-        <div class="footer-legal-links">
-          <a href="privacy-policy.html">Privacy Policy</a>
-          <a href="terms-and-conditions.html">Terms & Conditions</a>
-        </div>
-        <button class="scroll-top-btn" id="scroll-top-btn">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 19V5M5 12L12 5L19 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
-              stroke-linejoin="round" />
-          </svg>
-        </button>
+  <footer class="site">
+    <div class="cols">
+      <div>
+        <a class="logo" href="index.html">
+          <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo">
+        </a>
+        <p>From code to strategy, we've got you. Next-gen digital system architectures engineered from Lahore, Pakistan.</p>
       </div>
-    </section>
+      <div>
+        <h4>Pages</h4>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="cases.html">Cases</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+      </div>
+      <div>
+        <h4>Capabilities</h4>
+        <a href="services.html#engineering">Django &amp; .NET Apps</a>
+        <a href="services.html#cloud">Custom ERP &amp; CRM</a>
+        <a href="services.html#engineering">Custom Solutions</a>
+        <a href="services.html#tech-stack">Cloud Infrastructure</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="mailto:info@hatechlabs.me">info@hatechlabs.me</a>
+        <a href="https://www.linkedin.com/company/hatechlabs" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.facebook.com/hatechlabs" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://x.com/hatechlabs" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a href="https://www.instagram.com/hatechlabs.me/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+    <div class="mark" aria-hidden="true">HA Tech Labs</div>
+    <div class="base-row">
+      <span>&copy; 2026 Hatech Labs. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+      </div>
+      <button class="up">Back to top</button>
+    </div>
+  </footer>
 
-  <!-- GSAP & Lenis Setup -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
   <script src="js/main.js"></script>
-  <script src="js/animations.js"></script>
+  <script src="js/micro.js"></script>
 </body>
 
 </html>
