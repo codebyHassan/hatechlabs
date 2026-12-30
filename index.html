@@ -4,6 +4,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <link rel="icon" type="image/jpeg" href="images/favicon.jpeg">
 
   <!-- SEO Meta Tags -->
@@ -41,8 +44,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261230-9">
   <meta name="google-adsense-account" content="ca-pub-7305675771518385">
 
   <!-- Structured Data (JSON-LD) -->
@@ -77,12 +80,6 @@
 </head>
 
 <body>
-  <script>
-    if (sessionStorage.getItem('hatechlabs_loaded')) {
-      document.documentElement.classList.add('already-loaded');
-    }
-  </script>
-  <div class="intro" aria-hidden="true"><b>HA</b> Tech Labs</div>
   <i class="cursor" aria-hidden="true"></i>
 
   <header class="nav">
@@ -101,223 +98,262 @@
   </header>
 
   <main>
-    <!-- 1. Hero Section with 3D Laptop Stage -->
-    <section class="hero" id="home">
-      <div>
-        <span class="hero-kicker">Software Engineering Studio — Lahore</span>
-        <h1 data-split>Build. Innovate. Grow Together.</h1>
-        <p>Premium digital solutions for a smarter tomorrow. We engineer custom Django web apps, .NET enterprise systems, ERPs, CRMs, and tailored software.</p>
-        <div class="hero-actions">
-          <a class="btn" href="#contact">Start a Project</a>
-          <a class="link" href="#cases">Explore Our Work</a>
+    <!-- 00 / Editorial Hero -->
+    <section class="ed-hero" id="home">
+      <div class="ed-hero-meta mono">
+        <span>Hatechlabs — Software Engineering Studio</span>
+        <span>Johar Town, Lahore · 31.4697° N, 74.2728° E</span>
+      </div>
+
+      <h1 class="ed-hero-title" data-split>Software built for how businesses <em>actually</em> run.</h1>
+
+      <div class="ed-hero-bottom">
+        <p class="ed-hero-copy">
+          We design and engineer Django and .NET web applications, custom ERP and CRM platforms, and offline-ready shop software. From code to strategy, we build systems teams rely on daily.
+        </p>
+        <div class="ed-hero-right">
+          <div class="ed-hero-actions">
+            <a class="btn" href="contact.html">Start a conversation →</a>
+            <a class="ed-link" href="#capabilities">Capabilities</a>
+          </div>
+          <div class="ed-hero-index mono">
+            <span>01 Web Apps</span>
+            <span>02 ERP &amp; CRM</span>
+            <span>03 Local POS</span>
+            <span>04 APIs</span>
+          </div>
         </div>
       </div>
-      <div class="stage" aria-hidden="true">
-        <div class="laptop">
-          <div class="lid">
-            <div class="ui">
-              <aside></aside>
-              <div>
-                <strong>Operations overview</strong>
-                <div class="bars"><i style="--h:35%"></i><i style="--h:52%"></i><i style="--h:44%"></i><i style="--h:68%"></i><i style="--h:61%"></i><i style="--h:90%"></i></div>
-                <div class="rows"><i></i><i></i><i></i></div>
-              </div>
+    </section>
+
+    <!-- 01 / Approach -->
+    <section class="ed-section ed-dark" id="approach">
+      <div class="ed-statement-grid">
+        <span class="ed-label">01 / Approach</span>
+        <div>
+          <p class="ed-statement-text" data-words>
+            Most businesses outgrow spreadsheets and rigid templates before they expect to. We replace friction with calm, structured software shaped around your real workflow.
+          </p>
+          <p class="ed-statement-sub">
+            No inflated buzzwords or unnecessary complexity. We map your operations, agree on clear scope, and deliver maintainable code that your business owns completely upon settlement.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Capabilities Ledger -->
+    <section class="ed-section ed-paper" id="capabilities">
+      <div class="ed-section-head">
+        <span class="ed-label">02 / Capabilities</span>
+        <h2 data-split>Six disciplines, one engineering team.</h2>
+      </div>
+
+      <div class="ed-ledger">
+        <a class="ed-ledger-row" href="services.html#engineering">
+          <span class="ed-ledger-num mono">01</span>
+          <h3 class="ed-ledger-title">Django &amp; .NET Web Apps</h3>
+          <div>
+            <p class="ed-ledger-desc">Production-ready backends and browser platforms built for security, clean relational data models, and reliable performance.</p>
+            <div class="ed-ledger-stack mono">Python / Django · ASP.NET Core · PostgreSQL · MS SQL</div>
+          </div>
+          <span class="ed-ledger-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="ed-ledger-row" href="services.html#cloud">
+          <span class="ed-ledger-num mono">02</span>
+          <h3 class="ed-ledger-title">Custom ERP &amp; CRM Systems</h3>
+          <div>
+            <p class="ed-ledger-desc">Inventory control, supplier ledgers, billing, sales pipelines, and role-based dashboards tailored to your internal approvals.</p>
+            <div class="ed-ledger-stack mono">Inventory · Billing · RBAC · Reporting</div>
+          </div>
+          <span class="ed-ledger-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="ed-ledger-row" href="products.html">
+          <span class="ed-ledger-num mono">03</span>
+          <h3 class="ed-ledger-title">Shop &amp; Offline POS Software</h3>
+          <div>
+            <p class="ed-ledger-desc">Billing counters, credit ledgers, and stock systems built for local shops and businesses — running offline, online, or synced together.</p>
+            <div class="ed-ledger-stack mono">Local Shops · Retail · Restaurants · Hybrid Sync</div>
+          </div>
+          <span class="ed-ledger-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="ed-ledger-row" href="services.html#capabilities">
+          <span class="ed-ledger-num mono">04</span>
+          <h3 class="ed-ledger-title">Custom Software &amp; APIs</h3>
+          <div>
+            <p class="ed-ledger-desc">Decoupled REST APIs, management portals, and integrations connecting payments, accounting, and existing internal tools.</p>
+            <div class="ed-ledger-stack mono">REST APIs · Integrations · Microservices</div>
+          </div>
+          <span class="ed-ledger-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="ed-ledger-row" href="services.html#capabilities">
+          <span class="ed-ledger-num mono">05</span>
+          <h3 class="ed-ledger-title">Mobile Applications</h3>
+          <div>
+            <p class="ed-ledger-desc">Cross-platform mobile apps engineered for fast startup, clear navigation, and dependable offline sync when connectivity drops.</p>
+            <div class="ed-ledger-stack mono">Flutter · React Native · Swift / Kotlin</div>
+          </div>
+          <span class="ed-ledger-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="ed-ledger-row" href="services.html#engagement">
+          <span class="ed-ledger-num mono">06</span>
+          <h3 class="ed-ledger-title">Codebase &amp; UX Audits</h3>
+          <div>
+            <p class="ed-ledger-desc">Practical reviews of slow queries, cloud spend, UX friction, and technical debt — delivered as an actionable roadmap.</p>
+            <div class="ed-ledger-stack mono">Performance · Security · Architecture Review</div>
+          </div>
+          <span class="ed-ledger-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 03 / Architecture & Product Index -->
+    <section class="ed-section ed-white" id="work">
+      <div class="ed-section-head">
+        <span class="ed-label">03 / Selected Work</span>
+        <h2 data-split>Systems shaped for daily operation.</h2>
+      </div>
+
+      <div class="ed-work-list">
+        <article class="ed-project">
+          <div class="ed-project-media">
+            <img src="images/case-1.svg" alt="Collaborative workspace interface blueprint">
+          </div>
+          <div class="ed-project-body">
+            <span class="ed-project-meta mono">01 · Web Application · SaaS Interface</span>
+            <h3>Collaborative Workspaces</h3>
+            <p>Interface architecture and responsive browser workflows designed to keep distributed teams aligned across meetings, tasks, and shared documents without clutter.</p>
+            <a class="ed-link" href="cases.html">View portfolio</a>
+          </div>
+        </article>
+
+        <article class="ed-project">
+          <div class="ed-project-media">
+            <img src="images/case-2.svg" alt="Pricing and inventory ERP system layout">
+          </div>
+          <div class="ed-project-body">
+            <span class="ed-project-meta mono">02 · Django Backend · ERP &amp; Pricing</span>
+            <h3>Inventory &amp; Pricing Systems</h3>
+            <p>Structured Django backends and database schemas built for multi-item catalogs, supplier pricing updates, purchase tracking, and margin reporting.</p>
+            <a class="ed-link" href="products.html">Explore products</a>
+          </div>
+        </article>
+
+        <article class="ed-project">
+          <div class="ed-project-media dark-frame">
+            <img src="images/case-3.svg" alt="Task synchronization engine schematic">
+          </div>
+          <div class="ed-project-body">
+            <span class="ed-project-meta mono">03 · Sync Architecture · Web Platforms</span>
+            <h3>Fast Sync &amp; State Caching</h3>
+            <p>Client-side cache strategies and structured API layers that keep desktop counters, web portals, and team dashboards consistent with minimal waiting.</p>
+            <a class="ed-link" href="cases.html">View portfolio</a>
+          </div>
+        </article>
+
+        <article class="ed-project">
+          <div class="ed-project-media dark-frame">
+            <img src="images/case-4.svg" alt="Cloud infrastructure scaling diagram">
+          </div>
+          <div class="ed-project-body">
+            <span class="ed-project-meta mono">04 · Cloud &amp; DevOps · Infrastructure</span>
+            <h3>Cloud Deployment &amp; Scaling</h3>
+            <p>Clean CI/CD pipelines, container setups, and automated backups across Azure and AWS so deployments stay predictable as usage grows.</p>
+            <a class="ed-link" href="services.html#tech-stack">View tech stack</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="ed-note">
+        <strong>Portfolio note:</strong> Visual previews above use schematic assets currently in this repository. Add your verified project screenshots and case write-ups (such as live client builds) directly to <code>images/</code> to showcase them here without placeholder visuals.
+      </p>
+    </section>
+
+    <!-- 04 / Process -->
+    <section class="ed-section ed-dark" id="process">
+      <div class="ed-section-head">
+        <span class="ed-label">04 / Process</span>
+        <h2 data-split>How a project moves from idea to live system.</h2>
+      </div>
+
+      <div class="ed-process-grid">
+        <div class="ed-step">
+          <span class="ed-step-num mono">01</span>
+          <h3>Scope</h3>
+          <p>We learn your current workflow, bottlenecks, and technical constraints before recommending a build.</p>
+        </div>
+        <div class="ed-step">
+          <span class="ed-step-num mono">02</span>
+          <h3>Design</h3>
+          <p>You review structured screens and flows in plain language before engineering begins.</p>
+        </div>
+        <div class="ed-step">
+          <span class="ed-step-num mono">03</span>
+          <h3>Build</h3>
+          <p>We ship working pieces in weekly stages so you test real progress, not just slides.</p>
+        </div>
+        <div class="ed-step">
+          <span class="ed-step-num mono">04</span>
+          <h3>Handover</h3>
+          <p>Deployment, documentation, a 30-day post-launch bug-fix period, and optional ongoing support.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Leadership & Studio -->
+    <section class="ed-section ed-paper" id="about">
+      <div class="ed-section-head">
+        <span class="ed-label">05 / Studio</span>
+        <h2 data-split>Led by engineers, built for long-term clarity.</h2>
+      </div>
+
+      <div class="ed-leaders-grid">
+        <article class="ed-leader">
+          <div class="ed-leader-top">
+            <div class="ed-avatar"><img src="images/team-1.svg" alt="Muhammad Ahmad"></div>
+            <div>
+              <span class="ed-label">Founder &amp; CEO</span>
+              <h3>Muhammad Ahmad</h3>
             </div>
           </div>
-          <div class="base"></div>
+          <p>Tech strategist and product lead with 10+ years guiding distributed teams and aligning system design with practical business goals.</p>
+        </article>
+
+        <article class="ed-leader">
+          <div class="ed-leader-top">
+            <div class="ed-avatar"><img src="images/team-2.svg" alt="Hassan Afzal"></div>
+            <div>
+              <span class="ed-label">Co-Founder &amp; VP Engineering</span>
+              <h3>Hassan Afzal</h3>
+            </div>
+          </div>
+          <p>System architect with 8+ years building enterprise backends, API layers, and cloud infrastructure for dependable daily operations.</p>
+        </article>
+
+        <div class="ed-studio-box">
+          <span class="ed-label">Location &amp; Contact</span>
+          <p><strong>Hatechlabs</strong><br>Johar Town, Lahore, Punjab, Pakistan</p>
+          <a class="ed-link" href="mailto:info@hatechlabs.me">info@hatechlabs.me</a>
+          <a class="ed-link" href="about.html">More about the studio</a>
         </div>
       </div>
     </section>
 
-    <!-- 2. Brand Statement -->
-    <section class="light statement">
-      <h2 data-split>Complexity simplified.</h2>
-      <p>Innovating from Pakistan's technology hubs, we connect elite engineering talent with global standards. From code to strategy, we've got you.</p>
-    </section>
-
-    <!-- 3. Services List (SVG Line-Draw) -->
-    <section id="services" class="services">
-      <h2 data-split>What we build.</h2>
-      <ul>
-        <li data-d="M4 8h72v44H4zM4 18h72">
-          <h3>Django &amp; .NET Web Apps</h3>
-          <div>
-            <p>Production-grade Django backends and enterprise .NET systems built for high concurrency, security, and fast execution.</p>
-            <div class="service-tags"><span>Django</span><span>.NET 8/9</span><span>ASP.NET Core</span><span>PostgreSQL</span></div>
+    <!-- 06 / Direct Closing CTA -->
+    <section class="ed-cta" id="contact">
+      <div class="ed-cta-grid">
+        <h2 data-split>Tell us what you are building.</h2>
+        <div class="ed-cta-side">
+          <p>Whether you need a custom Django or .NET application, an ERP tailored to your warehouse, or offline-ready billing for your local shop — a short note is enough to start.</p>
+          <div class="ed-hero-actions">
+            <a class="btn invert" href="contact.html">Open inquiry form →</a>
+            <a class="ed-link" href="mailto:info@hatechlabs.me">info@hatechlabs.me</a>
           </div>
-        </li>
-        <li data-d="M40 6v48M12 30h56M40 30m-14 0a14 14 0 1 0 28 0a14 14 0 1 0-28 0">
-          <h3>Custom ERP &amp; CRM Systems</h3>
-          <div>
-            <p>Bespoke ERP and CRM platforms tailored to automate inventory, billing, client pipelines, and daily business operations.</p>
-            <div class="service-tags"><span>Custom ERP</span><span>CRM Pipelines</span><span>Inventory &amp; Billing</span></div>
-          </div>
-        </li>
-        <li data-d="M26 14L8 30l18 16M54 14l18 16-18 16M46 8L34 52">
-          <h3>Custom Software Solutions</h3>
-          <div>
-            <p>Tailor-made web solutions, scalable REST APIs, management portals, and cloud integrations engineered around your workflow.</p>
-            <div class="service-tags"><span>Web Portals</span><span>REST APIs</span><span>Microservices</span></div>
-          </div>
-        </li>
-        <li data-d="M8 8h28v20H8zM44 8h28v44H44zM8 36h28v16H8z">
-          <h3>Mobile Applications</h3>
-          <div>
-            <p>Native-grade cross-platform mobile apps with smooth transitions, offline support, and fast startup times.</p>
-            <div class="service-tags"><span>Flutter</span><span>React Native</span><span>Swift / Kotlin</span></div>
-          </div>
-        </li>
-        <li data-d="M8 14h64M8 30h48M8 46h56">
-          <h3>UI/UX System Design</h3>
-          <div>
-            <p>Design systems built for clean developer handoff, turning complex product flows into intuitive interfaces that convert.</p>
-            <div class="service-tags"><span>Figma</span><span>Prototyping</span><span>Design Tokens</span></div>
-          </div>
-        </li>
-        <li data-d="M16 20a26 20 0 0 1 48 0M64 8v12H52M64 40a26 20 0 0 1-48 0M16 52V40h12">
-          <h3>Design &amp; Tech Audits</h3>
-          <div>
-            <p>Deep audits of codebases, API latency, cloud cost leaks, UX friction, and technical debt with actionable roadmaps.</p>
-            <div class="service-tags"><span>Performance</span><span>Cloud Opt</span><span>Security Scans</span></div>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <!-- 4. Sticky Featured Cases Showcase -->
-    <section id="cases" class="work light">
-      <div class="screen" aria-hidden="true">
-        <div class="shot on s1"><b>Miro.<br>Smart Meetings</b><i></i><i></i><i></i></div>
-        <div class="shot s2"><b>Competera. Pricing &amp; ERP</b><i></i><i></i><i></i><i></i></div>
-        <div class="shot s3"><b>Linear. Sync Engine</b><i></i><i></i><i></i></div>
-        <div class="shot s4"><b>Connected Cloud Infra</b><svg viewBox="0 0 300 140"><path d="M50 70C110 0 190 0 250 70M50 70C110 140 190 140 250 70M50 70H250"/><circle cx="50" cy="70" r="18"/><circle cx="250" cy="70" r="18"/></svg></div>
-      </div>
-      <div class="chapters">
-        <article>
-          <span class="tag-pill">Product Design · SaaS</span>
-          <h2>Scaling remote collaborations</h2>
-          <p>We supported Miro in researching, designing, and optimizing their Smart Meetings experience, simplifying real-time coordination for millions of users.</p>
-          <a class="link" href="cases.html" style="width:fit-content">View all case studies</a>
-        </article>
-        <article>
-          <span class="tag-pill">AI Engineering · ERP</span>
-          <h2>AI-driven pricing engine</h2>
-          <p>Scalable backend systems processing millions of competitor pricing inputs hourly, delivering real-time cost models for global retail giants.</p>
-          <a class="link" href="cases.html" style="width:fit-content">View all case studies</a>
-        </article>
-        <article>
-          <span class="tag-pill">Web Platforms · Sync</span>
-          <h2>Superfast syncing engines</h2>
-          <p>Client-side cache layers and instant synchronization adapters slashing workspace refresh latencies below 50ms globally.</p>
-          <a class="link" href="cases.html" style="width:fit-content">View all case studies</a>
-        </article>
-        <article>
-          <span class="tag-pill">Kubernetes · DevOps</span>
-          <h2>Autoscaling cloud architectures</h2>
-          <p>Multi-region cluster scaling rules with custom metrics pipelines, lowering server overhead expenses by 30%.</p>
-          <a class="link" href="cases.html" style="width:fit-content">View all case studies</a>
-        </article>
-      </div>
-    </section>
-
-    <!-- 5. Process Timeline -->
-    <section class="process" id="process">
-      <h2 data-split>Crafting growth through code.</h2>
-      <ol>
-        <i class="line" aria-hidden="true"></i>
-        <li>
-          <h3>Architect &amp; Plan</h3>
-          <p>We analyze your requirements and craft a scalable digital strategy, selecting the right stack and modular architecture.</p>
-          <div class="process-bullets"><span>Requirement discovery</span><span>Figma blueprints &amp; wireframes</span></div>
-        </li>
-        <li>
-          <h3>Design &amp; Engineer</h3>
-          <p>Senior engineers build robust, high-performance web and mobile platforms with clean, testable code and sleek UX.</p>
-          <div class="process-bullets"><span>Clean backend APIs</span><span>Responsive UI implementation</span></div>
-        </li>
-        <li>
-          <h3>Optimize &amp; Scale</h3>
-          <p>Dedicated pods of engineers, DevOps architects, and product managers supporting continuous delivery and optimization.</p>
-          <div class="process-bullets"><span>Automated CI/CD pipelines</span><span>Performance audits &amp; scaling</span></div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- 6. Why Hatechlabs -->
-    <section id="about" class="why light">
-      <h2 data-split>Leading IT innovators in Pakistan.</h2>
-      <div>
-        <details name="why" open>
-          <summary>Custom-built solutions</summary>
-          <p>Software engineered around your real business logic, not rigid templates.</p>
-        </details>
-        <details name="why">
-          <summary>Django &amp; .NET mastery</summary>
-          <p>Production-ready Python/Django and ASP.NET Core backends built for reliability and speed.</p>
-        </details>
-        <details name="why">
-          <summary>Scalable architecture</summary>
-          <p>Decoupled, modular systems with room for more users, data, and modules.</p>
-        </details>
-        <details name="why">
-          <summary>Security &amp; confidentiality</summary>
-          <p>Mutual NDAs, RBAC, TLS encryption, and strict client IP ownership.</p>
-        </details>
-        <details name="why">
-          <summary>Long-term support</summary>
-          <p>Dedicated pods continue monitoring, optimizing, and improving after launch.</p>
-        </details>
-      </div>
-    </section>
-
-    <!-- 7. Leadership Team -->
-    <section id="team">
-      <h2 data-split>Our leaders.</h2>
-      <div class="team-grid">
-        <article class="team-card accent">
-          <span class="team-role">Partnerships</span>
-          <h3>Global Engineering Networks</h3>
-          <p>We collaborate with key cloud providers and open-source ecosystems to integrate modern frameworks directly into our delivery pipelines.</p>
-        </article>
-        <article class="team-card">
-          <div class="team-avatar"><img src="images/team-1.svg" alt="Muhammad Ahmad profile"></div>
-          <span class="team-role">Founder &amp; CEO</span>
-          <h3>Muhammad Ahmad</h3>
-          <p>Tech strategist and vision director with 10+ years leading distributed product teams and aligning design systems with modular architecture from Lahore.</p>
-          <div class="team-links">
-            <a href="https://www.linkedin.com/company/hatechlabs" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          </div>
-        </article>
-        <article class="team-card">
-          <div class="team-avatar"><img src="images/team-2.svg" alt="Hassan Afzal profile"></div>
-          <span class="team-role">Co-Founder &amp; VP of Engineering</span>
-          <h3>Hassan Afzal</h3>
-          <p>Senior system architect and tech lead with 8+ years building enterprise systems and directing engineering pods across high-scale cloud environments.</p>
-          <div class="team-links">
-            <a href="https://www.linkedin.com/company/hatechlabs" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 8. Products Teaser -->
-    <section class="teaser">
-      <h2 data-split>Software for local shops &amp; businesses.</h2>
-      <p>Explore practical POS, ERP, CRM, booking, and store products built for online, offline, and hybrid workflows.</p>
-      <a class="btn" href="products.html">Explore Products</a>
-    </section>
-
-    <section class="say light">
-      <p data-words>Good software is quiet. It removes steps, answers questions and lets your team get on with the work.</p>
-    </section>
-
-    <!-- 9. Contact CTA -->
-    <section id="contact" class="cta">
-      <h2 data-split>Let's launch your journey.</h2>
-      <p>Get complimentary technical advice on Django &amp; .NET web apps, ERPs, CRMs, or custom scaling needs.</p>
-      <div class="hero-actions">
-        <a class="btn" href="contact.html">Start a Project</a>
-        <a class="link" href="mailto:info@hatechlabs.me">info@hatechlabs.me</a>
+        </div>
       </div>
     </section>
   </main>
@@ -325,10 +361,10 @@
   <footer class="site">
     <div class="cols">
       <div>
-        <a class="logo" href="index.html">
+        <a class="logo" href="index.html" aria-label="Hatech Labs Home">
           <img src="logo/bg-remove-logo.png" alt="Hatech Labs Logo">
         </a>
-        <p>From code to strategy, we've got you. Next-gen digital system architectures engineered from Lahore, Pakistan.</p>
+        <p>From code to strategy, we've got you. Custom software, ERP, CRM, and shop systems engineered in Lahore, Pakistan.</p>
       </div>
       <div>
         <h4>Pages</h4>
@@ -337,12 +373,13 @@
         <a href="cases.html">Cases</a>
         <a href="products.html">Products</a>
         <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
       </div>
       <div>
         <h4>Capabilities</h4>
         <a href="services.html#engineering">Django &amp; .NET Apps</a>
         <a href="services.html#cloud">Custom ERP &amp; CRM</a>
-        <a href="services.html#engineering">Custom Solutions</a>
+        <a href="products.html">Shop &amp; POS Software</a>
         <a href="services.html#tech-stack">Cloud Infrastructure</a>
       </div>
       <div>
@@ -354,25 +391,22 @@
         <a href="https://www.instagram.com/hatechlabs.me/" target="_blank" rel="noopener noreferrer">Instagram</a>
       </div>
     </div>
-    <div class="mark" aria-hidden="true">HA Tech Labs</div>
+    <div class="mark" aria-hidden="true">Hatechlabs</div>
     <div class="base-row">
       <span>&copy; 2026 Hatech Labs. All rights reserved.</span>
       <div class="footer-legal">
         <a href="privacy-policy.html">Privacy Policy</a>
         <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
       </div>
-      <button class="up">Back to top</button>
+      <button class="up">Back to top ↑</button>
     </div>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/three-scene.js"></script>
-  <script src="js/pages.js"></script>
-  <script src="js/micro.js"></script>
+  <script src="js/main.js?v=20261230-9"></script>
+  <script src="js/micro.js?v=20261230-9"></script>
 </body>
 
 </html>

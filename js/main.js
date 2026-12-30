@@ -36,7 +36,7 @@ const chapters = $('.chapters article');
 
 const watch = (els, fn) => {
   if (!els.length) return;
-  const o = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && fn(e.target)), { rootMargin: '-45% 0px -45%' });
+  const o = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && fn(e.target)), { rootMargin: '-35% 0px -35%' });
   els.forEach(el => o.observe(el));
 };
 
@@ -117,11 +117,11 @@ if (window.gsap && window.ScrollTrigger && !calm) {
   const mm = gsap.matchMedia();
   mm.add('(min-width:801px) and (pointer:fine)', () => {
     const laptop = document.querySelector('.laptop');
-    const rx = laptop ? gsap.quickTo(laptop, 'rotationX', { duration: 0.35 }) : () => {};
-    const ry = laptop ? gsap.quickTo(laptop, 'rotationY', { duration: 0.35 }) : () => {};
+    const rx = laptop ? gsap.quickTo(laptop, 'rotationX', { duration: 0.35 }) : () => { };
+    const ry = laptop ? gsap.quickTo(laptop, 'rotationY', { duration: 0.35 }) : () => { };
     const cursorEl = document.querySelector('.cursor');
-    const cx = cursorEl ? gsap.quickTo(cursorEl, 'x', { duration: 0.1 }) : () => {};
-    const cy = cursorEl ? gsap.quickTo(cursorEl, 'y', { duration: 0.1 }) : () => {};
+    const cx = cursorEl ? gsap.quickTo(cursorEl, 'x', { duration: 0.1 }) : () => { };
+    const cy = cursorEl ? gsap.quickTo(cursorEl, 'y', { duration: 0.1 }) : () => { };
 
     if (laptop) gsap.set(laptop, { rotationX: 6, rotationY: -18 });
     const move = e => {

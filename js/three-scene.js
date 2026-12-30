@@ -520,37 +520,37 @@
     const open = calm ? 1 : 1 - Math.pow(1 - clamp((t - 0.2) / 0.85), 3);
 
     const tan = Math.tan(cam.fov * Math.PI / 360);
-    const halfW = 8.4 * tan * cam.aspect;
-    const s = desk ? Math.min(1.04, (halfW * 0.52) / 1.85) : 0.96;
+    const halfW = 9.6 * tan * cam.aspect;
+    const s = desk ? Math.min(0.88, (halfW * 0.46) / 1.85) : 0.86;
 
     laptop.scale.setScalar(s);
     laptop.position.set(
-      desk ? mix(halfW * 0.42, 0, q) : 0,
-      calm ? 0 : Math.sin(t * 0.85) * 0.055 * (1 - q),
+      desk ? mix(halfW * 0.4, 0, q) : 0,
+      (desk ? mix(-0.34, 0, q) : mix(-0.22, 0, q)) + (calm ? 0 : Math.sin(t * 0.85) * 0.045 * (1 - q)),
       0
     );
     laptop.rotation.set(
-      (0.14 + smoothMy * 0.16) * (1 - q),
-      (-0.46 + smoothMx * 0.42 + (1 - open) * -0.65) * (1 - q),
-      (smoothMx * -0.04) * (1 - q)
+      (0.14 + smoothMy * 0.14) * (1 - q),
+      (-0.46 + smoothMx * 0.38 + (1 - open) * -0.6) * (1 - q),
+      (smoothMx * -0.035) * (1 - q)
     );
 
     // Smooth MacBook Pro clamshell opening angle
-    lid.rotation.x = mix(Math.PI / 2, mix(-0.18, 0, q), open);
+    lid.rotation.x = mix(Math.PI / 2, mix(-0.16, 0, q), open);
 
-    // Smooth camera zoom into screen on scroll (tight fit so zero dark/white seam shows)
+    // Smooth camera zoom into screen on scroll (clear space below navbar when idle)
     const sy = (lidH / 2 + 0.085) * s;
     const sz = (-D / 2 + 0.075) * s;
     const d = Math.min(0.88, 1.48 / cam.aspect) * s / tan * 0.88;
-    cam.position.set(0, mix(2.45, sy, q), mix(8.4, sz + d, q));
-    cam.lookAt(0, mix(0.85, sy, q), mix(0, sz, q));
+    cam.position.set(0, mix(2.55, sy, q), mix(9.6, sz + d, q));
+    cam.lookAt(0, mix(1.08, sy, q), mix(0, sz, q));
 
     if (!desk) {
-      const dist = Math.max(8.2, 2.35 / (tan * cam.aspect));
-      cam.position.set(0, mix(dist * 0.28, sy, q), mix(dist, sz + d * 1.05, q));
-      cam.lookAt(0, mix(0.88, sy, q), mix(0, sz, q));
-      laptop.rotation.y = (-0.45 + q * 0.45 + (1 - open) * -0.65);
-      laptop.rotation.x = (0.12) * (1 - q);
+      const dist = Math.max(8.6, 2.75 / (tan * Math.max(0.65, cam.aspect)));
+      cam.position.set(0, mix(dist * 0.25, sy, q), mix(dist, sz + d * 1.1, q));
+      cam.lookAt(0, mix(1.02, sy, q), mix(0, sz, q));
+      laptop.rotation.y = (-0.4 + q * 0.4 + (1 - open) * -0.55);
+      laptop.rotation.x = 0.14 * (1 - q);
     }
 
     cards.forEach((c, i) => {
@@ -600,7 +600,7 @@
     });
   }
 
-  if (window.gsap && window.ScrollTrigger) {
+  if (window.gsap && window.ScrollTrigger && desk) {
     gsap.fromTo(
       '.screen',
       { rotationY: 14, rotationX: 4, transformPerspective: 1200 },
